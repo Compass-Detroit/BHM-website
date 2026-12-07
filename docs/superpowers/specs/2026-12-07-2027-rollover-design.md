@@ -12,7 +12,7 @@ directions and map URLs, ticket URL and call-for-speakers URL. Components read f
 | Value             | Setting                                                  |
 | ----------------- | -------------------------------------------------------- |
 | Year              | 2027                                                     |
-| Date              | "February 2027" (exact date and hours not yet known)     |
+| Date              | Saturday, February 27, 2027 (hours not yet known)        |
 | Venue             | Hollywood Casino Hotel at Greektown, Conference Center   |
 | Address           | 555 E. Lafayette St, Detroit, MI 48226                   |
 | Tickets           | https://bit.ly/bhmsummit27                               |
@@ -30,7 +30,7 @@ Venue details come from GDG-Detroit/midevfest26.
 **Location**
 - Show the Greektown venue, map and directions in the current visual style.
 - Remove DTE, MGM parking and Lumen. Parking reads "details coming soon".
-- No machine-readable `<time>` value until the date is known.
+- Show the date without hours; the `<time>` value is `2027-02-27`.
 
 **Sessions and speakers**
 - Label both as being from the 2026 Summit. The 2026 data stays where it is.
