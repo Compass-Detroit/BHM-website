@@ -86,7 +86,7 @@ const PartnersSection = ({ partnersData = {}, year }) => {
               <p className="text-gray-600">
                 We are currently looking for partners for this event.
               </p>
-              {year && isCurrentYear && (
+              {year && (
                 <CTAButton
                   href="mailto:whatupdoe@compass-detroit.com"
                   label="Become a Partner"

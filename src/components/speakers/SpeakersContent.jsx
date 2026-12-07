@@ -8,6 +8,7 @@ import { SpeakerContext } from '@/components/speakers/SpeakerContext'
 
 import { DIRECTION } from '@/constants/directions'
 import { IoChevronDown } from 'react-icons/io5'
+import { EVENT } from '@/data/event'
 
 const SpeakersContent = ({ year, defaultExpanded }) => {
   const [isExpanded, setIsExpanded] = useState(defaultExpanded)
@@ -39,6 +40,9 @@ const SpeakersContent = ({ year, defaultExpanded }) => {
           } transition-transform duration-100 ease-linear`}
         />
       </button>
+      <p className="px-12 text-center text-base font-semibold uppercase tracking-wide text-bhm-neutral-700 sm:text-xl">
+        From our {year} Summit
+      </p>
       <h2 className="w-full text-center font-biorhyme text-5xl text-bhm-neutral-900 md:text-5xl lg:text-6xl">
         {year} Speakers
       </h2>
@@ -98,7 +102,7 @@ const SpeakersContent = ({ year, defaultExpanded }) => {
         the link below.
       </p>
       <a
-        href="https://www.papercall.io/midevfest2025"
+        href={EVENT.speakersUrl}
         target="_blank"
         className="flex items-center rounded bg-sky-900 px-8 py-5 text-primary-400 shadow-xl transition delay-75 duration-100 ease-in-out hover:-translate-y-1 hover:scale-110 hover:cursor-pointer"
         rel="noreferrer"
