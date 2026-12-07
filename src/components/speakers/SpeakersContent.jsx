@@ -40,7 +40,7 @@ const SpeakersContent = ({ year, defaultExpanded }) => {
           } transition-transform duration-100 ease-linear`}
         />
       </button>
-      <p className="text-center text-xl font-semibold uppercase tracking-wide text-bhm-neutral-700">
+      <p className="px-12 text-center text-base font-semibold uppercase tracking-wide text-bhm-neutral-700 sm:text-xl">
         From our {year} Summit
       </p>
       <h2 className="w-full text-center font-biorhyme text-5xl text-bhm-neutral-900 md:text-5xl lg:text-6xl">
