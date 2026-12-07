@@ -2,9 +2,9 @@ name: CI Pipeline
 
 on:
   pull_request:
-    branches: [main]
+    branches: ['2027']
   push:
-    branches: [main]
+    branches: ['2027']
 
 jobs:
   quality-and-build:

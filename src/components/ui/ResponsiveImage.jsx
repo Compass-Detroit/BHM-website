@@ -10,7 +10,7 @@ const ResponsiveImage = ({
   className = '',
   ...props
 }) => {
-  const finalAlt = alt ?? 'Michigan DevFest 2025 event logo'
+  const finalAlt = alt ?? 'Black History Month Innovation Summit'
 
   // Use srcSet if provided, otherwise fall back to single src
   const webpSrcSetValue = webpSrcSet || webpSrc

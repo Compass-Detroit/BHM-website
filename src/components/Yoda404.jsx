@@ -97,7 +97,7 @@ const Yoda404 = () => {
         <p className="text-sm text-gray-800">
           The page you&apos;re looking for doesn&apos;t exist. Use the
           navigation above to find what you need, or return to our homepage to
-          explore Compass Detroit 2026.
+          explore Compass Detroit 2027.
         </p>
       </div>
     </div>
