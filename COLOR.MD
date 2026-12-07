@@ -202,7 +202,7 @@ These suggestions align with the symbolism (red = sacrifice & struggle, green = 
 - **Ribbons or badges** — e.g. “Featured” or “Honoring” when you want a strong accent.
 - **Focus/active states** — Red border or ring on focused buttons (already high contrast).
 
-*Consider adding a screenshot or mockup to this PR: e.g. a hero with a red CTA, or a card with a red “Featured” ribbon.*
+_Consider adding a screenshot or mockup to this PR: e.g. a hero with a red CTA, or a card with a red “Featured” ribbon._
 
 ### Green (`bhm-green-*`)
 
@@ -212,7 +212,7 @@ These suggestions align with the symbolism (red = sacrifice & struggle, green = 
 - **Calendar/events** — Event cards or “Upcoming” sections to tie green to future and growth.
 - **Decorative accents** — Subtle borders, icons, or small shapes in green on neutral or dark backgrounds.
 
-*Consider adding a screenshot or mockup to this PR: e.g. a “Spotlight” badge, an event card with green accent, or a success state.*
+_Consider adding a screenshot or mockup to this PR: e.g. a “Spotlight” badge, an event card with green accent, or a success state._
 
 ### Summary
 

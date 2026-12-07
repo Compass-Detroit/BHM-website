@@ -279,8 +279,6 @@ The site is deployed on [Vercel](https://vercel.com) and uses Vercel Analytics a
 
 This project uses GitHub Issues & GitHub Projects in the [Compass-Detroit/BHM-website](https://github.com/Compass-Detroit/BHM-website) repository for tracking development. Please create an issue if you encounter any problems or have suggestions for improvements.
 
-
 ### Pull Requests
 
 Please submit a pull request for any changes you'd like to make.
-
