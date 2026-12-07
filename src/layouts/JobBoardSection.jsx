@@ -3,8 +3,6 @@ import { jobBoardData } from '@/data/2026/jobboard'
 import SectionSkipLink from '@/components/ui/SectionSkipLink'
 
 const JobBoardSection = ({ year = new Date().getFullYear() }) => {
-  const isCurrentYear = year === new Date().getFullYear()
-
   return (
     <section
       id="jobboard"
@@ -13,7 +11,7 @@ const JobBoardSection = ({ year = new Date().getFullYear() }) => {
       <SectionSkipLink href="#partners">Skip job board</SectionSkipLink>
       <div className="relative w-full pt-0">
         <h2 className="relative z-10 w-full text-center font-biorhyme text-5xl text-bhm-neutral-900 md:text-5xl lg:text-6xl">
-          {year && !isCurrentYear ? `${year} ` : ''}Job Board
+          {year ? `${year} ` : ''}Job Board
         </h2>
       </div>
 
@@ -41,7 +39,7 @@ const JobBoardSection = ({ year = new Date().getFullYear() }) => {
               className="group block h-full"
               aria-label={
                 company.name === 'Resume Drop'
-                  ? 'Submit your resume at https://bit.ly/midevfest-resume-drop (opens in a new tab)'
+                  ? `Submit your resume at ${company.website} (opens in a new tab)`
                   : `Visit ${company.name}'s careers page at ${company.website} (opens in a new tab)`
               }
             >

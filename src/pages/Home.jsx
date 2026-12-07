@@ -10,6 +10,7 @@ import SpeakersSection from '@/layouts/SpeakersSection'
 import AttendeeSection from '@/layouts/AttendeeSection'
 import ScholarshipsSection from '@/layouts/ScholarshipsSection'
 
+import { EVENT } from '@/data/event'
 import { partnersData } from '@/data/2026/partners'
 import {
   scholarshipOrganizations,
@@ -19,20 +20,18 @@ import { SpeakersData as Speakers2026 } from '@/data/2026/speakers'
 import { teamData } from '@/data/2026/team'
 
 function Home() {
-  const currentYear = new Date().getFullYear()
   return (
     <PageLayout>
       <h1 id="main-heading" className="sr-only">
-        Compass Detroit {currentYear}
+        Compass Detroit {EVENT.year}
       </h1>
       <LandingSection />
       <AttendeeSection />
       <LocationSection />
       <SessionsSection
-        year={currentYear}
+        year={EVENT.programYear}
         speakersData={Speakers2026}
         tracks={[
-          'Map',
           'Build with AI',
           'Level Up',
           'Leadership',
@@ -43,20 +42,20 @@ function Home() {
         ]}
       />
 
-      <SpeakersSection year={currentYear} speakersData={Speakers2026} />
+      <SpeakersSection year={EVENT.programYear} speakersData={Speakers2026} />
 
       <MembersSection />
 
-      <JobBoardSection year={currentYear} />
+      <JobBoardSection year={EVENT.programYear} />
 
-      <PartnersSection year={currentYear} partnersData={partnersData} />
+      <PartnersSection year={EVENT.programYear} partnersData={partnersData} />
 
       <ScholarshipsSection
         winners={scholarshipWinners}
         organizations={scholarshipOrganizations}
       />
 
-      <TeamSection year={currentYear} teamData={teamData} />
+      <TeamSection year={EVENT.programYear} teamData={teamData} />
     </PageLayout>
   )
 }

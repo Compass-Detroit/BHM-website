@@ -7,6 +7,7 @@ import SectionSkipLink from '@/components/ui/SectionSkipLink'
 import VenueMaps from '@/components/sessions/VenueMaps'
 
 import { conferenceActivities } from '@/data/2026/conferenceActivities'
+import { EVENT } from '@/data/event'
 import { DIRECTION } from '@/constants/directions'
 import { IoChevronDown, IoChevronForward, IoChevronBack } from 'react-icons/io5'
 
@@ -44,8 +45,7 @@ const trackDescriptions = {
         id="build-with-ai-heading"
         className="mx-auto mb-4 text-center text-3xl font-semibold text-bhm-neutral-800"
       >
-        <span className="font-bold">Build with AI Stage</span> is located in
-        Service Building 120 (SB{'\u00A0'}120)
+        <span className="font-bold">Build with AI Stage</span>
       </h3>
     </>
   ),
@@ -55,8 +55,7 @@ const trackDescriptions = {
         id="innovation-heading"
         className="mx-auto mb-4 text-center text-3xl font-semibold text-bhm-neutral-800"
       >
-        <span className="font-bold">Innovation Stage</span> is located on the
-        1st floor of Walker Crisler Building (WCB), Room{'\u00A0'}103
+        <span className="font-bold">Innovation Stage</span>
       </h3>
       <p className="mb-6 max-w-4xl text-pretty text-center text-2xl text-bhm-neutral-700">
         Discover groundbreaking ideas and emerging technologies shaping the
@@ -70,8 +69,7 @@ const trackDescriptions = {
         id="level-up-heading"
         className="mx-auto mb-4 text-center text-3xl font-semibold text-bhm-neutral-800"
       >
-        <span className="font-bold">Level Up Stage</span> is located in Town
-        Square
+        <span className="font-bold">Level Up Stage</span>
       </h3>
       <p className="mb-6 max-w-4xl text-pretty text-center text-2xl text-bhm-neutral-700">
         Advance your career and personal growth. From mentorship to leadership,
@@ -86,10 +84,7 @@ const trackDescriptions = {
         id="leadership-heading"
         className="mx-auto mb-4 text-center text-3xl font-semibold text-bhm-neutral-800"
       >
-        <span className="font-bold">Leadership Stage</span> is located in Walker
-        Crisler Building Floor 2 Rooms 275 and 278 (WCB{'\u00A0'}275{'\u00A0'}
-        and
-        {'\u00A0'}278)
+        <span className="font-bold">Leadership Stage</span>
       </h3>
       <p className="mb-6 max-w-4xl text-pretty text-center text-2xl text-bhm-neutral-700">
         Discover insights from founders and entrepreneurs building the next
@@ -103,8 +98,7 @@ const trackDescriptions = {
         id="ai-foundations-heading"
         className="mx-auto mb-4 text-center text-3xl font-semibold text-bhm-neutral-800"
       >
-        <span className="font-bold">AI Foundations Stage</span> is located in
-        Walker Crisler Building Floor 1 Room 105 (WCB{'\u00A0'}105)
+        <span className="font-bold">AI Foundations Stage</span>
       </h3>
       <p className="mb-6 max-w-4xl text-pretty text-center text-2xl text-bhm-neutral-700">
         Build your foundational knowledge of artificial intelligence.{' '}
@@ -117,8 +111,7 @@ const trackDescriptions = {
         id="careers-heading"
         className="mx-auto mb-4 text-center text-3xl font-semibold text-bhm-neutral-800"
       >
-        <span className="font-bold">Careers Stage</span> is located in Walker
-        Crisler Building Floor 1
+        <span className="font-bold">Careers Stage</span>
       </h3>
     </>
   ),
@@ -128,8 +121,7 @@ const trackDescriptions = {
         id="breakout-sessions-heading"
         className="mx-auto mb-4 text-center text-3xl font-semibold text-bhm-neutral-800"
       >
-        <span className="font-bold">Breakout Sessions</span> is located on the
-        2nd floor of Walker Crisler Building (WCB),{'\u00A0'}Room{'\u00A0'}255
+        <span className="font-bold">Breakout Sessions</span>
       </h3>
       <p className="mb-6 max-w-4xl text-pretty text-center text-2xl text-bhm-neutral-700">
         Focused discussions and interactive sessions on specialized topics. Join
@@ -317,9 +309,9 @@ const SessionsSection = ({
         speaking, sign up with the link below.
       </p>
       <a
-        href="https://www.papercall.io/midevfest2025"
+        href={EVENT.speakersUrl}
         target="_blank"
-        aria-label="Apply to speak at Michigan DevFest 2025 - opens in new tab"
+        aria-label={`Apply to speak at BHM Innovation Summit ${EVENT.year} - opens in new tab`}
         className="flex items-center rounded bg-sky-900 px-8 py-5 text-bhm-gold-50 shadow-xl transition delay-75 duration-100 ease-in-out hover:-translate-y-1 hover:scale-110 hover:cursor-pointer focus:outline-none focus:ring-2 focus:ring-focus-ring focus:ring-offset-2"
         rel="noreferrer"
       >
@@ -356,6 +348,9 @@ const SessionsSection = ({
             } transition-transform duration-100 ease-linear`}
           />
         </button>
+        <p className="px-12 text-center text-base font-semibold uppercase tracking-wide text-bhm-neutral-700 sm:text-xl">
+          From our {year} Summit
+        </p>
         <h2 className="my-8 text-center font-biorhyme text-5xl text-bhm-neutral-900 md:text-5xl lg:text-6xl">
           {year} Schedule
         </h2>
@@ -503,7 +498,7 @@ const SessionsSection = ({
                         sessionTitle={item.sessionTitle}
                         sessionDesc={item.sessionDesc}
                         sessionTime={item.sessionTime}
-                        sessionRoom={item.sessionRoom}
+                        sessionRoom=""
                         sessionDuration={item.sessionDuration}
                       />
                     </li>
@@ -515,7 +510,7 @@ const SessionsSection = ({
                         cta={item.cta ?? null}
                         time={item.time}
                         timeEnd={item.timeEnd}
-                        room={item.room}
+                        room={undefined}
                       />
                     </li>
                   )
