@@ -49,7 +49,7 @@ const MembersSection = () => {
             <CTAButton
               href="https://bit.ly/compass2026"
               label="Become a Member"
-              ariaLabel="Join Compass Detroit as a member - opens in new tab"
+              ariaLabel="Become a Member of Compass Detroit (opens in new tab)"
               className="text-xl font-semibold text-bhm-neutral-900"
               target="_blank"
               rel="noreferrer"

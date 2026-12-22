@@ -18,10 +18,10 @@ We use `eslint-plugin-jsx-a11y` to catch accessibility issues during development
 
 ```bash
 # Run accessibility linting
-npm run lint:a11y
+pnpm run lint:a11y
 
 # Run accessibility check (alias)
-npm run a11y:check
+pnpm run a11y:check
 ```
 
 **Configuration**: `.eslintrc.a11y.cjs`
@@ -209,12 +209,12 @@ These styles live in `src/index.css` (`.nav-menu-expanded` and the reflow media 
 Run accessibility linting before committing:
 
 ```bash
-npm run lint:a11y
+pnpm run lint:a11y
 ```
 
 ### 2. Runtime Testing
 
-- Start development server: `npm run dev`
+- Start development server: `pnpm run dev`
 - Open browser console to see axe-core warnings
 - Fix any reported accessibility violations
 
@@ -251,13 +251,13 @@ Accessibility testing is integrated into our git workflow:
 
 ```bash
 # Run full accessibility check (linting + automated testing)
-npm run a11y:check
+pnpm run a11y:check
 
 # Run accessibility checks on staged files only
-npm run a11y:check:staged
+pnpm run a11y:check:staged
 
 # Run lint-staged (includes accessibility checks)
-npx lint-staged
+pnpm exec lint-staged
 ```
 
 ## Common Issues and Solutions
@@ -295,7 +295,7 @@ npx lint-staged
 If you encounter accessibility issues or need guidance:
 
 1. Check the browser console for axe-core warnings
-2. Run `npm run lint:a11y` to see ESLint accessibility errors
+2. Run `pnpm run lint:a11y` to see ESLint accessibility errors
 3. Consult the resources above
 4. Test with actual assistive technologies
 5. Ask for help from team members familiar with accessibility

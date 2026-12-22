@@ -46,13 +46,13 @@ function LandingSection() {
                 href={EVENT.ticketsUrl}
                 label="GET TICKETS"
                 icon={<FaTicket />}
-                ariaLabel={`Get your tickets today for BHM Innovation Summit ${EVENT.year}`}
+                ariaLabel={`Get Tickets for BHM Innovation Summit ${EVENT.year}`}
               />
               <CTAButton
                 href={EVENT.speakersUrl}
                 label="CALL FOR SPEAKERS"
                 icon={<FaMicrophone />}
-                ariaLabel={`Apply to speak at BHM Innovation Summit ${EVENT.year}`}
+                ariaLabel={`Call for Speakers — apply to speak at BHM Innovation Summit ${EVENT.year}`}
               />
             </div>
           </div>

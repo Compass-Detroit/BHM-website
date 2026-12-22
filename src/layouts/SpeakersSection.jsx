@@ -1,6 +1,6 @@
 import PropTypes from 'prop-types'
 
-import { SpeakerProvider } from '@/components/speakers/SpeakerContext'
+import { SpeakerProvider } from '@/components/speakers/SpeakerProvider'
 import SpeakersContent from '@/components/speakers/SpeakersContent'
 
 const SpeakersSection = ({

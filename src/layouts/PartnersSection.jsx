@@ -90,7 +90,7 @@ const PartnersSection = ({ partnersData = {}, year }) => {
                 <CTAButton
                   href="mailto:whatupdoe@compass-detroit.com"
                   label="Become a Partner"
-                  ariaLabel="Join us as a partner"
+                  ariaLabel="Become a Partner with Compass Detroit"
                   className="text-xl font-semibold text-bhm-neutral-900"
                   variant="secondary"
                   icon={<FaEnvelope />}
