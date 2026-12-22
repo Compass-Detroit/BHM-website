@@ -1,5 +1,6 @@
 import {CaseIcon} from '@sanity/icons/Case'
 import {defineField, defineType} from 'sanity'
+import {isUniquePerEvent} from './lib/isUniquePerEvent'
 
 export const jobListing = defineType({
   name: 'jobListing',
@@ -21,7 +22,7 @@ export const jobListing = defineType({
     defineField({
       name: 'slug',
       type: 'slug',
-      options: {source: 'name', maxLength: 96},
+      options: {source: 'name', maxLength: 96, isUnique: isUniquePerEvent},
       validation: (rule) => rule.required(),
     }),
     defineField({

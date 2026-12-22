@@ -1,5 +1,6 @@
 import {SparklesIcon} from '@sanity/icons/Sparkles'
 import {defineArrayMember, defineField, defineType} from 'sanity'
+import {isUniquePerEvent} from './lib/isUniquePerEvent'
 
 export const scholarship = defineType({
   name: 'scholarship',
@@ -21,7 +22,7 @@ export const scholarship = defineType({
     defineField({
       name: 'slug',
       type: 'slug',
-      options: {source: 'organizationName', maxLength: 96},
+      options: {source: 'organizationName', maxLength: 96, isUnique: isUniquePerEvent},
       validation: (rule) => rule.required(),
     }),
     defineField({

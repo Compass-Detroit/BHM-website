@@ -13,9 +13,19 @@ export const structure: StructureResolver = (S, context) => {
   const fetchEventsByYear = () =>
     context
       .getClient({apiVersion: SANITY_API_VERSION})
-      .fetch<{_id: string; year: number}[]>(
-        '*[_type == "event" && defined(year)] | order(year desc){_id, year}',
+      .fetch<{_id: string; year: number; title?: string}[]>(
+        '*[_type == "event" && defined(year)] | order(year desc){_id, year, title}',
+        {},
+        {perspective: 'published'},
       )
+
+  const formatEventLabel = (
+    eventDoc: {_id: string; year: number; title?: string},
+    allEvents: {_id: string; year: number; title?: string}[],
+  ) => {
+    const duplicateYear = allEvents.filter((e) => e.year === eventDoc.year).length > 1
+    return duplicateYear && eventDoc.title ? eventDoc.title : String(eventDoc.year)
+  }
 
   return S.list()
     .title('Content')
@@ -43,24 +53,25 @@ export const structure: StructureResolver = (S, context) => {
           return S.list()
             .title('Sessions')
             .items([
-              ...events.map(({_id, year}) =>
-                S.listItem()
-                  .id(`sessions-${year}`)
-                  .title(String(year))
+              ...events.map((eventDoc) => {
+                const label = formatEventLabel(eventDoc, events)
+                return S.listItem()
+                  .id(`sessions-${eventDoc._id}`)
+                  .title(label)
                   .child(
                     S.documentList()
-                      .id(`sessions-${year}-list`)
-                      .title(`Sessions ${year}`)
+                      .id(`sessions-${eventDoc._id}-list`)
+                      .title(`Sessions ${label}`)
                       .schemaType('session')
                       .apiVersion(SANITY_API_VERSION)
                       .filter('_type == "session" && event._ref == $eventId')
-                      .params({eventId: _id})
+                      .params({eventId: eventDoc._id})
                       .defaultOrdering(TIME_ORDERING)
                       .initialValueTemplates([
-                        S.initialValueTemplateItem('session-for-event', {eventId: _id}),
+                        S.initialValueTemplateItem('session-for-event', {eventId: eventDoc._id}),
                       ]),
-                  ),
-              ),
+                  )
+              }),
               ...(events.length > 0 ? [S.divider()] : []),
               S.listItem()
                 .title('All sessions')
@@ -79,24 +90,25 @@ export const structure: StructureResolver = (S, context) => {
           return S.list()
             .title('Activities')
             .items([
-              ...events.map(({_id, year}) =>
-                S.listItem()
-                  .id(`activities-${year}`)
-                  .title(String(year))
+              ...events.map((eventDoc) => {
+                const label = formatEventLabel(eventDoc, events)
+                return S.listItem()
+                  .id(`activities-${eventDoc._id}`)
+                  .title(label)
                   .child(
                     S.documentList()
-                      .id(`activities-${year}-list`)
-                      .title(`Activities ${year}`)
+                      .id(`activities-${eventDoc._id}-list`)
+                      .title(`Activities ${label}`)
                       .schemaType('activity')
                       .apiVersion(SANITY_API_VERSION)
                       .filter('_type == "activity" && event._ref == $eventId')
-                      .params({eventId: _id})
+                      .params({eventId: eventDoc._id})
                       .defaultOrdering([...TIME_ORDERING, {field: 'sortOrder', direction: 'asc'}])
                       .initialValueTemplates([
-                        S.initialValueTemplateItem('activity-for-event', {eventId: _id}),
+                        S.initialValueTemplateItem('activity-for-event', {eventId: eventDoc._id}),
                       ]),
-                  ),
-              ),
+                  )
+              }),
               ...(events.length > 0 ? [S.divider()] : []),
               S.listItem()
                 .title('All activities')

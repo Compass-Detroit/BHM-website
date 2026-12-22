@@ -1,5 +1,6 @@
 import {ClockIcon} from '@sanity/icons/Clock'
 import {defineField, defineType} from 'sanity'
+import {isUniquePerEvent} from './lib/isUniquePerEvent'
 import {validateTime24} from './lib/timeValidation'
 
 export const activity = defineType({
@@ -22,7 +23,11 @@ export const activity = defineType({
     defineField({
       name: 'slug',
       type: 'slug',
-      options: {source: 'title', maxLength: 96},
+      options: {
+        source: (doc) => [doc.title, doc.startTime].filter(Boolean).join('-'),
+        maxLength: 96,
+        isUnique: isUniquePerEvent,
+      },
       validation: (rule) => rule.required(),
     }),
     defineField({

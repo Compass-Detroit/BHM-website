@@ -1,5 +1,6 @@
 import {StarIcon} from '@sanity/icons/Star'
 import {defineField, defineType} from 'sanity'
+import {isUniquePerEvent} from './lib/isUniquePerEvent'
 
 /**
  * Partners and sponsors share one document type. `tier` is optional because
@@ -70,9 +71,9 @@ export const partner = defineType({
     defineField({
       name: 'slug',
       type: 'slug',
-      options: {source: 'name', maxLength: 96},
+      options: {source: 'name', maxLength: 96, isUnique: isUniquePerEvent},
       validation: (rule) => rule.required(),
-      description: 'Stable key for imports (e.g. compass-detroit).',
+      description: 'Stable key per event for imports (e.g. compass-detroit).',
       group: 'profile',
     }),
     defineField({

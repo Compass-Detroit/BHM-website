@@ -1,5 +1,6 @@
 import {PresentationIcon} from '@sanity/icons/Presentation'
 import {defineArrayMember, defineField, defineType} from 'sanity'
+import {isUniquePerEvent} from './lib/isUniquePerEvent'
 import {validateTime24} from './lib/timeValidation'
 
 export const session = defineType({
@@ -22,7 +23,7 @@ export const session = defineType({
     defineField({
       name: 'slug',
       type: 'slug',
-      options: {source: 'title', maxLength: 96},
+      options: {source: 'title', maxLength: 96, isUnique: isUniquePerEvent},
       validation: (rule) => rule.required(),
     }),
     defineField({
@@ -114,7 +115,8 @@ export const session = defineType({
           },
         }),
       ],
-      validation: (rule) => rule.min(1).error('Every session needs at least one speaker.'),
+      validation: (rule) =>
+        rule.required().min(1).error('Every session needs at least one speaker.'),
     }),
     defineField({
       name: 'published',

@@ -1,5 +1,6 @@
 import {UserIcon} from '@sanity/icons/User'
 import {defineField, defineType} from 'sanity'
+import {isUniquePerEvent} from './lib/isUniquePerEvent'
 
 export const speaker = defineType({
   name: 'speaker',
@@ -27,9 +28,9 @@ export const speaker = defineType({
     defineField({
       name: 'slug',
       type: 'slug',
-      options: {source: 'name', maxLength: 96},
+      options: {source: 'name', maxLength: 96, isUnique: isUniquePerEvent},
       validation: (rule) => rule.required(),
-      description: 'Stable key for n8n upserts (e.g. jenna-ritten).',
+      description: 'Stable key per event for n8n upserts (e.g. jenna-ritten).',
       group: 'profile',
     }),
     defineField({

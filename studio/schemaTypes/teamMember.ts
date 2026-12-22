@@ -1,5 +1,6 @@
 import {UsersIcon} from '@sanity/icons/Users'
 import {defineField, defineType} from 'sanity'
+import {isUniquePerEvent} from './lib/isUniquePerEvent'
 
 /**
  * Only team groups rendered by TeamSection belong here (compass and devteam).
@@ -44,9 +45,9 @@ export const teamMember = defineType({
     defineField({
       name: 'slug',
       type: 'slug',
-      options: {source: 'name', maxLength: 96},
+      options: {source: 'name', maxLength: 96, isUnique: isUniquePerEvent},
       validation: (rule) => rule.required(),
-      description: 'Stable key for imports (e.g. jenna-ritten).',
+      description: 'Stable key per event for imports (e.g. jenna-ritten).',
       group: 'profile',
     }),
     defineField({
