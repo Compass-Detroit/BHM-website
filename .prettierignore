@@ -1,3 +1,9 @@
 pnpm-lock.yaml
+studio/pnpm-lock.yaml
 dist
 node_modules
+studio/node_modules
+studio/dist
+studio/.sanity
+*.tsbuildinfo
+.superpowers
