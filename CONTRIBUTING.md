@@ -6,8 +6,8 @@ Thank you for your interest in contributing to the Black History Month Innovatio
 
 ### Prerequisites
 
-- Node.js 18 or higher
-- npm or yarn package manager
+- Node.js 22 or higher
+- pnpm (enable via `corepack enable`)
 - Git
 
 ### Development Setup
@@ -23,13 +23,13 @@ Thank you for your interest in contributing to the Black History Month Innovatio
 3. **Install dependencies**:
 
    ```bash
-   npm install
+   pnpm install
    ```
 
 4. **Start the development server**:
 
    ```bash
-   npm run dev
+   pnpm run dev
    ```
 
 5. **Open your browser** and navigate to `http://localhost:5173`
@@ -64,7 +64,7 @@ All pull requests are automatically checked for:
 - **Code Formatting**: Prettier ensures consistent code formatting
 - **Build Verification**: Ensures the application builds successfully
 - **Accessibility**: Automated accessibility testing with axe-core and pa11y
-- **Security**: npm audit checks for security vulnerabilities
+- **Security**: pnpm audit checks for security vulnerabilities
 
 ### Manual Checks
 
@@ -97,16 +97,16 @@ git checkout -b fix/your-bug-fix
 
 ```bash
 # Run linting
-npm run lint
+pnpm run lint
 
 # Check formatting
-npm run format:check
+pnpm run format:check
 
 # Run accessibility tests
-npm run test:a11y
+pnpm run test:a11y
 
 # Build the application
-npm run build
+pnpm run build
 ```
 
 ### 4. Commit Your Changes
@@ -176,10 +176,7 @@ We are committed to making the Black History Month Innovation Summit website acc
 
 ```bash
 # Run automated accessibility tests
-npm run test:a11y
-
-# Run pa11y tests
-npm run test:a11y:pa11y
+pnpm run test:a11y
 ```
 
 ## Code Style Guidelines

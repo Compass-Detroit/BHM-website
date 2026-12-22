@@ -8,8 +8,8 @@ This project was forked from the Compass Detroit and Michigan DevFest websites.
 
 ### Prerequisites
 
-- Node.js
-- npm
+- Node.js 22+
+- pnpm (enable via `corepack enable`)
 - VS Code (recommended)
 
 ### Recommended VS Code Extensions
@@ -35,13 +35,13 @@ cd BHM-website
 2. Install the project dependencies:
 
 ```bash
-npm i # or npm install
+pnpm install
 ```
 
 3. Start the development server:
 
 ```bash
-npm run dev
+pnpm run dev
 ```
 
 4. Open your browser and navigate to the port shown in your terminal, by default this will be `[http://localhost:5173](http://localhost:5173)`. You can manually update the port in the `vite.config.js` file by adding a server object and adding a port property, with the port you'd like your server to run on in case you have conflicts.
@@ -106,16 +106,16 @@ Currently, no environment variables are required to run the application. The app
 
 ## Development Scripts
 
-| Command                | Description                                                   |
-| ---------------------- | ------------------------------------------------------------- |
-| `npm run dev`          | Start the development server via Vite                         |
-| `npm run build`        | Build the project for production                              |
-| `npm run preview`      | Create a preview of the production build locally              |
-| `npm run lint`         | Check code for linting errors (includes Tailwind class order) |
-| `npm run lint:fix`     | Automatically fix linting errors                              |
-| `npm run format`       | Format code with Prettier                                     |
-| `npm run format:check` | Check code formatting with Prettier                           |
-| `npm run commitlint`   | Validate commit message format                                |
+| Command                 | Description                                                   |
+| ----------------------- | ------------------------------------------------------------- |
+| `pnpm run dev`          | Start the development server via Vite                         |
+| `pnpm run build`        | Build the project for production                              |
+| `pnpm run preview`      | Create a preview of the production build locally              |
+| `pnpm run lint`         | Check code for linting errors (includes Tailwind class order) |
+| `pnpm run lint:fix`     | Automatically fix linting errors                              |
+| `pnpm run format`       | Format code with Prettier                                     |
+| `pnpm run format:check` | Check code formatting with Prettier                           |
+| `pnpm run commitlint`   | Validate commit message format                                |
 
 ## Project Structure
 
@@ -135,9 +135,9 @@ src/
 
 This project uses ESLint and Prettier for code quality and formatting:
 
-- Run `npm run lint` to check for linting issues
-- Run `npm run format:check` to check code formatting
-- Use `npm run lint:fix` and `npm run format` to automatically fix issues
+- Run `pnpm run lint` to check for linting issues
+- Run `pnpm run format:check` to check code formatting
+- Use `pnpm run lint:fix` and `pnpm run format` to automatically fix issues
 
 ### Git Hooks
 
@@ -253,7 +253,7 @@ This project uses a **manual class ordering** approach for optimal control and r
 ### Building for Production
 
 ```bash
-npm run build
+pnpm run build
 ```
 
 The built files will be in the `dist/` directory, ready for deployment.
@@ -270,7 +270,7 @@ The site is deployed on [Vercel](https://vercel.com) and uses Vercel Analytics a
 **To deploy manually** (e.g. from a fork):
 
 1. Connect the repository to Vercel
-2. Use the default Vite preset (build command: `npm run build`, output directory: `dist/`)
+2. Use the default Vite preset (build command: `pnpm run build`, output directory: `dist/`)
 3. Deploy
 
 **Alternative**: Use [Docker](#docker) for self-hosted deployments.

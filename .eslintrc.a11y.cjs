@@ -1,3 +1,5 @@
+const path = require('path')
+
 module.exports = {
   root: true,
   env: { browser: true, es2020: true },
@@ -20,7 +22,10 @@ module.exports = {
   ],
   parserOptions: { ecmaVersion: 'latest', sourceType: 'module' },
   settings: {
-    react: { version: '18.2' },
+    react: { version: 'detect' },
+    tailwindcss: {
+      config: path.join(__dirname, 'tailwind.config.js'),
+    },
     'jsx-a11y': {
       components: {
         // Map custom components to semantic HTML elements

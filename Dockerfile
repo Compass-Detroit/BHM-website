@@ -1,7 +1,9 @@
 # Black History Month Innovation Summit Website (BHM-website)
 # Build: docker build -t bhm-website .
 # Run:   docker run -p 3000:3000 bhm-website
-FROM node:alpine
+FROM node:22-alpine
+
+RUN corepack enable
 
 WORKDIR /app
 
@@ -10,15 +12,13 @@ RUN addgroup -g 1001 -S nodejs && \
 
 COPY . .
 
-RUN npm ci && npm cache clean --force
+RUN pnpm install --frozen-lockfile && pnpm store prune
 
-RUN npm run build
-
-RUN npm prune --omit=dev --include=dev vite
+RUN pnpm run build
 
 RUN chown -R appuser:nodejs /app
 USER appuser
 
 EXPOSE 3000
 
-CMD ["npm", "run", "preview", "--", "--host", "0.0.0.0", "--port", "3000"]
+CMD ["pnpm", "run", "preview", "--", "--host", "0.0.0.0", "--port", "3000"]

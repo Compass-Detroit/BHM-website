@@ -1,3 +1,5 @@
+const path = require('path')
+
 module.exports = {
   root: true,
   env: { browser: true, es2020: true },
@@ -18,9 +20,9 @@ module.exports = {
   ],
   parserOptions: { ecmaVersion: 'latest', sourceType: 'module' },
   settings: {
-    react: { version: '18.2' },
+    react: { version: 'detect' },
     tailwindcss: {
-      config: 'tailwind.config.js',
+      config: path.join(__dirname, 'tailwind.config.js'),
       callees: ['classnames', 'clsx', 'ctl', 'cn'],
     },
   },
