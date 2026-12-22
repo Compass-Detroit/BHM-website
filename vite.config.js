@@ -30,6 +30,8 @@ export default defineConfig({
   ],
   // route based code splitting
   build: {
+    // Vite 4's default browser support; newer majors raise this baseline
+    target: ['es2020', 'edge88', 'firefox78', 'chrome87', 'safari14'],
     sourcemap: true,
     rollupOptions: {
       output: {
