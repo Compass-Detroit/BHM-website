@@ -68,11 +68,6 @@ function SessionCard({
             ? `session-${sessionTitle.replace(/\s+/g, '-').toLowerCase()}`
             : undefined
         }
-        aria-label={
-          sessionTitle
-            ? `Toggle session details for ${sessionTitle}`
-            : `Session: ${sessionTitle}`
-        }
         className="flex w-full items-center justify-between p-3 md:px-8 lg:px-14"
       >
         <div
