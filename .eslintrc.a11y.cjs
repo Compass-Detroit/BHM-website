@@ -19,6 +19,7 @@ module.exports = {
     '.eslintrc.a11y.cjs',
     'node_modules',
     '.prettierrc',
+    'studio',
   ],
   parserOptions: { ecmaVersion: 'latest', sourceType: 'module' },
   settings: {
