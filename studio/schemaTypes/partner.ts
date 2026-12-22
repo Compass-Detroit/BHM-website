@@ -16,7 +16,7 @@ const TIER_OPTIONS = [
 ]
 
 const TIER_LABELS: Record<string, string> = Object.fromEntries(
-  TIER_OPTIONS.map(({title, value}) => [value, title])
+  TIER_OPTIONS.map(({title, value}) => [value, title]),
 )
 
 function tierLabel(value: string | undefined): string | undefined {

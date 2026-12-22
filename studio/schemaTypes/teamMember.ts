@@ -10,7 +10,7 @@ const TEAM_GROUP_OPTIONS = [
 ]
 
 const TEAM_GROUP_LABELS: Record<string, string> = Object.fromEntries(
-  TEAM_GROUP_OPTIONS.map(({title, value}) => [value, title])
+  TEAM_GROUP_OPTIONS.map(({title, value}) => [value, title]),
 )
 
 function teamGroupLabel(value: string | undefined): string | undefined {

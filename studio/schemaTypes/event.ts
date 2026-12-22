@@ -8,7 +8,7 @@ const STATUS_OPTIONS = [
 ]
 
 const STATUS_LABELS: Record<string, string> = Object.fromEntries(
-  STATUS_OPTIONS.map(({title, value}) => [value, title])
+  STATUS_OPTIONS.map(({title, value}) => [value, title]),
 )
 
 export const event = defineType({

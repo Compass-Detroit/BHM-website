@@ -44,6 +44,8 @@ module.exports = {
       'warn',
       { allowConstantExport: true },
     ],
+    'tailwindcss/no-custom-classname': 'off',
+    'tailwindcss/classnames-order': 'off',
 
     // Critical accessibility rules - set to error level
     'jsx-a11y/alt-text': 'error',

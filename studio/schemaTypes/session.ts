@@ -55,7 +55,8 @@ export const session = defineType({
     defineField({
       name: 'room',
       type: 'string',
-      description: 'Venue-specific room name (leave blank for archived years across venue changes).',
+      description:
+        'Venue-specific room name (leave blank for archived years across venue changes).',
     }),
     defineField({
       name: 'durationMinutes',
