@@ -27,7 +27,7 @@ const PartnersSection = ({ partnersData = {}, year }) => {
       </SectionSkipLink>
 
       <div className="relative w-full pt-0">
-        <h2 className="w-full text-center font-biorhyme text-5xl text-bhm-neutral-900 md:text-5xl lg:text-6xl">
+        <h2 className="w-full text-center font-montserrat text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
           {year ? `${year} ` : ''}Partners
         </h2>
       </div>

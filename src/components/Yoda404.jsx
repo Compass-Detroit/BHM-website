@@ -27,10 +27,10 @@ const Yoda404 = () => {
     <div className="flex min-h-screen flex-col items-center justify-center gap-8 bg-gradient-to-br from-emerald-50 to-primary-100 p-8 text-center">
       {/* 404 Error Display */}
       <div className="mb-4">
-        <h1 className="font-biorhyme text-8xl font-bold text-emerald-800">
+        <h1 className="font-montserrat text-8xl font-bold text-emerald-800">
           404
         </h1>
-        <h2 className="mt-2 text-5xl text-bhm-neutral-900 md:text-5xl lg:text-6xl">
+        <h2 className="mt-2 font-montserrat text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
           Page Not Found
         </h2>
       </div>

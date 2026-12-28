@@ -21,7 +21,7 @@ function LocationSection() {
           </div>
           <h2
             id="location-heading"
-            className="font-biorhyme text-5xl text-bhm-neutral-900 md:text-5xl lg:text-6xl dark:text-bhm-neutral-50"
+            className="font-montserrat text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight dark:text-bhm-neutral-50"
           >
             When & Where
           </h2>

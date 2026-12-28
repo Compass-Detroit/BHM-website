@@ -10,7 +10,7 @@ const JobBoardSection = ({ year = new Date().getFullYear() }) => {
     >
       <SectionSkipLink href="#partners">Skip job board</SectionSkipLink>
       <div className="relative w-full pt-0">
-        <h2 className="relative z-10 w-full text-center font-biorhyme text-5xl text-bhm-neutral-900 md:text-5xl lg:text-6xl">
+        <h2 className="relative z-10 w-full text-center font-montserrat text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
           {year ? `${year} ` : ''}Job Board
         </h2>
       </div>
@@ -39,7 +39,7 @@ const JobBoardSection = ({ year = new Date().getFullYear() }) => {
               className="group block h-full"
               aria-label={
                 company.name === 'Resume Drop'
-                  ? `Submit your resume at ${company.website} (opens in a new tab)`
+                  ? `Resume Drop — submit your resume at ${company.website} (opens in a new tab)`
                   : `Visit ${company.name}'s careers page at ${company.website} (opens in a new tab)`
               }
             >

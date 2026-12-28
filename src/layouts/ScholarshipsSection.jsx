@@ -19,7 +19,7 @@ const ScholarshipsSection = ({ winners = [], organizations = [] }) => {
       <div className="mx-auto w-full max-w-7xl">
         {/* Heading */}
         <div className="mb-4 text-center">
-          <h2 className="font-biorhyme text-5xl text-bhm-neutral-900 md:text-5xl lg:text-6xl">
+          <h2 className="font-montserrat text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
             Conference Scholarship Winners
           </h2>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-gray-600 md:text-lg">

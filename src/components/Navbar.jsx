@@ -417,6 +417,7 @@ function Navbar() {
           className="min-w-0 transition-opacity hover:opacity-80"
           onClick={handleHomeNavigation}
           aria-label="Go to home page"
+          aria-current={isHomePage ? 'page' : undefined}
         >
           <CompassDetroitLogo
             textColor={
