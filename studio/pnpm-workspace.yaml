@@ -1,0 +1,4 @@
+# Marks studio/ as its own pnpm root so it keeps an independent
+# pnpm-lock.yaml and node_modules/ separate from the root Vite app.
+packages:
+  - '.'

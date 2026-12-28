@@ -19,6 +19,7 @@ module.exports = {
     '.eslintrc.a11y.cjs',
     'node_modules',
     '.prettierrc',
+    'studio',
   ],
   parserOptions: { ecmaVersion: 'latest', sourceType: 'module' },
   settings: {
@@ -43,6 +44,8 @@ module.exports = {
       'warn',
       { allowConstantExport: true },
     ],
+    'tailwindcss/no-custom-classname': 'off',
+    'tailwindcss/classnames-order': 'off',
 
     // Critical accessibility rules - set to error level
     'jsx-a11y/alt-text': 'error',
