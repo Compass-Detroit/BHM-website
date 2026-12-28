@@ -112,7 +112,7 @@ function ConfettiBurst({ active }) {
     <canvas
       ref={canvasRef}
       aria-hidden="true"
-      className="pointer-events-none fixed inset-0 z-[60] size-full"
+      className="pointer-events-none fixed inset-0 z-[70] size-full"
     />
   )
 }

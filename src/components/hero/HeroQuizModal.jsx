@@ -1,4 +1,5 @@
 import { useEffect, useReducer, useRef } from 'react'
+import { createPortal } from 'react-dom'
 import PropTypes from 'prop-types'
 import {
   FaArrowRight,
@@ -62,6 +63,10 @@ function HeroQuizModal({ onClose, initialSeenIds = [], onSeenIdsChange }) {
   const dialogRef = useRef(null)
   const closeButtonRef = useRef(null)
   const nextButtonRef = useRef(null)
+  const hintCalloutRef = useRef(null)
+  const questionHeadingRef = useRef(null)
+  const completeHeadingRef = useRef(null)
+  const hasMountedRef = useRef(false)
 
   const currentQuestion = state.questions[state.currentIndex]
   const isRevealed =
@@ -101,6 +106,12 @@ function HeroQuizModal({ onClose, initialSeenIds = [], onSeenIdsChange }) {
       const first = focusable[0]
       const last = focusable[focusable.length - 1]
 
+      if (!container.contains(document.activeElement)) {
+        event.preventDefault()
+        ;(event.shiftKey ? last : first).focus()
+        return
+      }
+
       if (event.shiftKey && document.activeElement === first) {
         event.preventDefault()
         last.focus()
@@ -117,12 +128,23 @@ function HeroQuizModal({ onClose, initialSeenIds = [], onSeenIdsChange }) {
     }
   }, [onClose])
 
-  // Move focus to Next Question button after a reveal for smooth keyboard play
+  // Keep keyboard focus inside the modal across every state/question transition
   useEffect(() => {
-    if (isRevealed) {
-      nextButtonRef.current?.focus()
+    if (!hasMountedRef.current) {
+      hasMountedRef.current = true
+      return
     }
-  }, [isRevealed])
+
+    if (state.phase === 'wrong_first') {
+      hintCalloutRef.current?.focus()
+    } else if (isRevealed) {
+      nextButtonRef.current?.focus()
+    } else if (state.phase === 'complete') {
+      completeHeadingRef.current?.focus()
+    } else if (state.phase === 'answering') {
+      questionHeadingRef.current?.focus()
+    }
+  }, [state.phase, isRevealed, state.currentIndex, currentQuestion?.id])
 
   const handleSelectOption = (optionId) => {
     dispatch({ type: 'SELECT_OPTION', optionId })
@@ -189,7 +211,11 @@ function HeroQuizModal({ onClose, initialSeenIds = [], onSeenIdsChange }) {
             </span>
           </div>
 
-          <h3 className="mb-5 font-biorhyme text-xl leading-snug text-bhm-gold-50 sm:text-2xl">
+          <h3
+            ref={questionHeadingRef}
+            tabIndex={-1}
+            className="mb-5 font-biorhyme text-xl leading-snug text-bhm-gold-50 focus:outline-none sm:text-2xl"
+          >
             {currentQuestion.question}
           </h3>
 
@@ -260,7 +286,11 @@ function HeroQuizModal({ onClose, initialSeenIds = [], onSeenIdsChange }) {
           {/* Live feedback / hint / reinforcement area */}
           <div aria-live="polite" className="mt-5">
             {state.phase === 'wrong_first' && (
-              <div className="rounded-xl border border-bhm-gold-400/70 bg-bhm-gold-950 p-4 text-bhm-gold-50">
+              <div
+                ref={hintCalloutRef}
+                tabIndex={-1}
+                className="rounded-xl border border-bhm-gold-400/70 bg-bhm-gold-950 p-4 text-bhm-gold-50 focus:outline-none"
+              >
                 <div className="flex items-start gap-3">
                   <FaLightbulb
                     className="mt-0.5 size-5 shrink-0 text-primary-400"
@@ -341,7 +371,11 @@ function HeroQuizModal({ onClose, initialSeenIds = [], onSeenIdsChange }) {
           <FaTrophy className="size-8" aria-hidden="true" />
         </div>
 
-        <h3 className="font-biorhyme text-3xl text-primary-300 sm:text-4xl">
+        <h3
+          ref={completeHeadingRef}
+          tabIndex={-1}
+          className="font-biorhyme text-3xl text-primary-300 focus:outline-none sm:text-4xl"
+        >
           {headline}
         </h3>
         <p className="mt-2 max-w-xl text-base text-bhm-gold-50 sm:text-lg">
@@ -396,12 +430,12 @@ function HeroQuizModal({ onClose, initialSeenIds = [], onSeenIdsChange }) {
     )
   }
 
-  return (
+  const modalContent = (
     <div
       role="dialog"
       aria-modal="true"
       aria-labelledby="pioneers-quiz-title"
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-3 backdrop-blur-sm sm:p-6"
+      className="fixed inset-0 z-[60] flex items-center justify-center bg-black/80 p-3 backdrop-blur-sm sm:p-6"
     >
       <ConfettiBurst
         active={state.phase === 'complete' && state.showConfetti}
@@ -489,6 +523,8 @@ function HeroQuizModal({ onClose, initialSeenIds = [], onSeenIdsChange }) {
       </div>
     </div>
   )
+
+  return createPortal(modalContent, document.body)
 }
 
 HeroQuizModal.propTypes = {
