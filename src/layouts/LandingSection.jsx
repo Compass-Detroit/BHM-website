@@ -1,15 +1,40 @@
+import { lazy, Suspense, useCallback, useRef, useState } from 'react'
 import CTAButton from '@/components/ui/CTAButton'
-import BHM2026BGImage from '@/assets/images/bhm2026.webp'
+import HeroTechHistoryBg from '@/assets/images/hero-tech-history.webp'
 import bhmLogo from '@/assets/images/bhmLogo.svg'
-import { FaMicrophone, FaTicket } from 'react-icons/fa6'
+import { FaGamepad, FaMicrophone, FaTicket } from 'react-icons/fa6'
 import { EVENT } from '@/data/event'
 
+const HeroQuizModal = lazy(() => import('@/components/hero/HeroQuizModal'))
+
 function LandingSection() {
+  const [isQuizOpen, setIsQuizOpen] = useState(false)
+  const [seenIds, setSeenIds] = useState([])
+  const quizTriggerRef = useRef(null)
+
+  const handleOpenQuiz = useCallback(() => {
+    setIsQuizOpen(true)
+  }, [])
+
+  const handleCloseQuiz = useCallback(() => {
+    setIsQuizOpen(false)
+    requestAnimationFrame(() => {
+      quizTriggerRef.current?.focus()
+    })
+  }, [])
+
   return (
-    <section id="landing" className="relative mt-16 bg-bhm-neutral-950">
+    <section
+      id="landing"
+      className="relative mt-16 overflow-hidden bg-bhm-black-950"
+    >
       <div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-80"
-        style={{ backgroundImage: `url(${BHM2026BGImage})` }}
+        className="hero-backdrop-drift pointer-events-none absolute inset-0 bg-cover bg-center bg-no-repeat opacity-90"
+        style={{ backgroundImage: `url(${HeroTechHistoryBg})` }}
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute inset-0 bg-gradient-to-b from-bhm-black-950/65 via-bhm-black-950/35 to-bhm-black-950/75"
         aria-hidden="true"
       />
       <div className="relative z-10 mx-auto flex max-w-[1600px] flex-col lg:flex-row">
@@ -22,9 +47,9 @@ function LandingSection() {
           />
         </div>
 
-        <div className="relative z-10 flex w-full flex-col justify-between bg-bhm-black-950/70 lg:w-1/2">
-          <div className="flex grow flex-col items-center justify-center space-y-8 px-16 py-20 opacity-100 lg:mt-14">
-            <h2 className="font-biorhyme text-5xl text-bhm-gold-200 ">
+        <div className="relative z-10 flex w-full flex-col justify-between bg-bhm-black-950/75 backdrop-blur-[2px] lg:w-1/2">
+          <div className="flex grow flex-col items-center justify-center space-y-6 px-6 py-12 opacity-100 sm:px-12 lg:mt-6 lg:p-14">
+            <h2 className="font-biorhyme text-4xl text-bhm-gold-200 sm:text-5xl">
               <time dateTime={EVENT.isoDate}>{EVENT.date}</time>
             </h2>
 
@@ -55,9 +80,34 @@ function LandingSection() {
                 ariaLabel={`Call for Speakers — apply to speak at BHM Innovation Summit ${EVENT.year}`}
               />
             </div>
+
+            <div className="flex flex-col items-center pt-2 text-center">
+              <button
+                ref={quizTriggerRef}
+                type="button"
+                onClick={handleOpenQuiz}
+                className="inline-flex items-center gap-3 rounded-full border-2 border-bhm-gold-300/80 bg-bhm-black-950/90 px-6 py-3 text-sm font-semibold tracking-wide text-bhm-gold-100 shadow-lg transition-all hover:-translate-y-0.5 hover:border-primary-400 hover:bg-bhm-gold-950 hover:text-primary-300 focus:outline-none focus:ring-2 focus:ring-primary-400 focus:ring-offset-2 focus:ring-offset-bhm-black-950 sm:text-base"
+              >
+                <FaGamepad
+                  className="size-5 text-primary-400"
+                  aria-hidden="true"
+                />
+                <span>Who Built the Tech? Play the Quiz</span>
+              </button>
+            </div>
           </div>
         </div>
       </div>
+
+      {isQuizOpen && (
+        <Suspense fallback={null}>
+          <HeroQuizModal
+            onClose={handleCloseQuiz}
+            initialSeenIds={seenIds}
+            onSeenIdsChange={setSeenIds}
+          />
+        </Suspense>
+      )}
     </section>
   )
 }
