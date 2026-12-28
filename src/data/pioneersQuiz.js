@@ -1,16 +1,31 @@
+import alanEmtageImg from '@/assets/images/pioneers/alan-emtage.webp'
 import annieEasleyImg from '@/assets/images/pioneers/annie-easley.webp'
 import ayannaHowardImg from '@/assets/images/pioneers/ayanna-howard.webp'
+import charlesIsbellImg from '@/assets/images/pioneers/charles-isbell.webp'
 import christineDardenImg from '@/assets/images/pioneers/christine-darden.webp'
+import davidBlackwellImg from '@/assets/images/pioneers/david-blackwell.webp'
 import dorothyVaughanImg from '@/assets/images/pioneers/dorothy-vaughan.webp'
+import emmettChappelleImg from '@/assets/images/pioneers/emmett-chappelle.webp'
+import georgeCarruthersImg from '@/assets/images/pioneers/george-carruthers.webp'
 import gladysWestImg from '@/assets/images/pioneers/gladys-west.webp'
+import granvilleWoodsImg from '@/assets/images/pioneers/granville-woods.webp'
+import guionBlufordImg from '@/assets/images/pioneers/guion-bluford.webp'
+import isaacGillamImg from '@/assets/images/pioneers/isaac-gillam.webp'
+import jamesWestImg from '@/assets/images/pioneers/james-west.webp'
+import jerryLawsonImg from '@/assets/images/pioneers/jerry-lawson.webp'
 import joyBuolamwiniImg from '@/assets/images/pioneers/joy-buolamwini.webp'
+import juanGilbertImg from '@/assets/images/pioneers/juan-gilbert.webp'
 import katherineJohnsonImg from '@/assets/images/pioneers/katherine-johnson.webp'
 import kimberlyBryantImg from '@/assets/images/pioneers/kimberly-bryant.webp'
 import latanyaSweeneyImg from '@/assets/images/pioneers/latanya-sweeney.webp'
+import lewisLatimerImg from '@/assets/images/pioneers/lewis-latimer.webp'
+import lonnieJohnsonImg from '@/assets/images/pioneers/lonnie-johnson.webp'
 import marianCroakImg from '@/assets/images/pioneers/marian-croak.webp'
 import maryJacksonImg from '@/assets/images/pioneers/mary-jackson.webp'
 import melbaRoyMoutonImg from '@/assets/images/pioneers/melba-roy-mouton.webp'
 import redietAbebeImg from '@/assets/images/pioneers/rediet-abebe.webp'
+import ronaldMcnairImg from '@/assets/images/pioneers/ronald-mcnair.webp'
+import thomasMensahImg from '@/assets/images/pioneers/thomas-mensah.webp'
 import timnitGebruImg from '@/assets/images/pioneers/timnit-gebru.webp'
 import valerieThomasImg from '@/assets/images/pioneers/valerie-thomas.webp'
 
@@ -36,7 +51,7 @@ export const PIONEERS_QUIZ = [
     era: '1940s–1960s',
     technology: 'NASA FORTRAN Computing',
     question:
-      'Who taught herself and her West Area Computing team FORTRAN when NASA installed its first IBM mainframes, becoming the agency’s first Black supervisor?',
+      'Who mastered FORTRAN when NASA installed its first IBM mainframes and trained the West Area Computing team, becoming the agency’s first Black supervisor?',
     hint: 'She led the all-Black West Area Computing Unit at Langley and ensured her mathematicians stayed indispensable in the electronic computing era.',
     reinforcement:
       'Dorothy Vaughan foresaw the shift from hand calculation to electronic computers, mastering FORTRAN and training her team to lead Langley’s Analysis and Computation Division.',
@@ -66,7 +81,7 @@ export const PIONEERS_QUIZ = [
     era: '1950s–1980s',
     technology: 'Supersonic Wind-Tunnel Analysis',
     question:
-      'Who petitioned a Virginia court to attend night engineering classes and became NASA’s first Black female engineer, analyzing high-speed wind-tunnel flight data?',
+      'Who petitioned a Virginia court to attend night engineering classes and analyzed high-speed flight data inside NASA’s Supersonic Pressure Tunnel?',
     hint: 'She worked inside Langley’s Supersonic Pressure Tunnel and later led programs advancing women and minorities in STEM at NASA.',
     reinforcement:
       'Mary Jackson authored a dozen aerodynamic research reports at NASA Langley and later became Federal Women’s Program Manager to open doors for the next generation of engineers.',
@@ -241,5 +256,236 @@ export const PIONEERS_QUIZ = [
     imageAlt: 'Portrait of computer scientist Dr. Latanya Sweeney',
     credit: 'Parker Higgins',
     license: 'CC BY 4.0',
+  },
+  {
+    id: 'jerry-lawson',
+    name: 'Jerry Lawson',
+    era: '1970s',
+    technology: 'Video Game Cartridges',
+    question:
+      'Which Fairchild Semiconductor engineer led the design of the Channel F console and pioneered interchangeable ROM video game cartridges?',
+    hint: 'He was one of the few Black engineers in Silicon Valley’s Homebrew Computer Club and later founded VideoSoft, an early Black-owned game studio.',
+    reinforcement:
+      'Jerry Lawson engineered the Fairchild Channel F’s swappable ROM cartridge system in 1976, transforming home gaming from single-game boxes into programmable platforms.',
+    image: jerryLawsonImg,
+    imageAlt:
+      'Portrait of video game engineering pioneer Jerry Lawson at a console',
+    credit: 'Drew Verbis / OU133',
+    license: 'CC BY-SA 4.0',
+  },
+  {
+    id: 'james-west',
+    name: 'James E. West',
+    era: '1960s–Present',
+    technology: 'Electret Microphones',
+    question:
+      'Which Bell Labs acoustician co-invented the foil electret microphone—the compact sensor inside roughly 90% of modern phones, laptops, and headsets?',
+    hint: 'Working alongside Gerhard Sessler, he patented the electret condenser microphone in 1962 and holds over 250 U.S. and foreign patents.',
+    reinforcement:
+      'Dr. James E. West co-invented the foil electret microphone at Bell Labs and later became a professor at Johns Hopkins, shaping how nearly every modern device captures sound.',
+    image: jamesWestImg,
+    imageAlt: 'Portrait of acoustician and inventor Dr. James E. West',
+    credit: 'Sonavi Labs',
+    license: 'CC BY-SA 4.0',
+  },
+  {
+    id: 'alan-emtage',
+    name: 'Alan Emtage',
+    era: '1990s–Present',
+    technology: 'First Internet Search Engine',
+    question:
+      'Which McGill University computer scientist created Archie in 1990—widely recognized as the world’s first internet search engine?',
+    hint: 'Born in Barbados, he wrote scripts to automatically index public FTP file archives, pioneering techniques later adopted by modern web search engines.',
+    reinforcement:
+      'Alan Emtage built Archie to index files across early internet FTP servers and co-chaired the IETF working group that created the Uniform Resource Locator (URL) standard.',
+    image: alanEmtageImg,
+    imageAlt: 'Portrait of computer scientist Alan Emtage',
+    credit: 'Bajan64',
+    license: 'CC BY-SA 4.0',
+  },
+  {
+    id: 'david-blackwell',
+    name: 'David Blackwell',
+    era: '1940s–1990s',
+    technology: 'Dynamic Programming & Game Theory',
+    question:
+      'Which UC Berkeley mathematician and statistician pioneered dynamic programming, sequential analysis, and the Rao–Blackwell theorem foundational to modern machine learning?',
+    hint: 'He became the first Black scholar inducted into the National Academy of Sciences and chaired UC Berkeley’s Department of Statistics.',
+    reinforcement:
+      'David Blackwell’s breakthroughs in Bayesian statistics, game theory, and dynamic programming underpin modern reinforcement learning, decision theory, and computer science.',
+    image: davidBlackwellImg,
+    imageAlt: 'Portrait of mathematician and statistician David Blackwell',
+    credit: 'George Bergman',
+    license: 'CC BY-SA 4.0',
+  },
+  {
+    id: 'lonnie-johnson',
+    name: 'Lonnie Johnson',
+    era: '1970s–Present',
+    technology: 'Spacecraft Power & Energy Tech',
+    question:
+      'Which NASA Jet Propulsion Laboratory engineer helped design power systems for the Galileo and Cassini missions while also inventing the Super Soaker and advanced battery technology?',
+    hint: 'He holds over 100 patents—including the Johnson Thermo-Electrochemical Converter (JTEC)—and founded Johnson Research and Development in Atlanta.',
+    reinforcement:
+      'Dr. Lonnie Johnson engineered nuclear power and fault-protection systems for NASA’s Galileo Jupiter probe and later invested in solid-state battery and clean-energy research.',
+    image: lonnieJohnsonImg,
+    imageAlt: 'Portrait of engineer and inventor Dr. Lonnie Johnson',
+    credit: 'U.S. Office of Naval Research',
+    license: 'Public Domain',
+  },
+  {
+    id: 'george-carruthers',
+    name: 'George Carruthers',
+    era: '1960s–2000s',
+    technology: 'Apollo 16 UV Space Telescope',
+    question:
+      'Which Naval Research Laboratory astrophysicist invented the gold-plated Far Ultraviolet Camera/Spectrograph placed on the Moon during Apollo 16?',
+    hint: 'His lunar observatory captured the first far-ultraviolet images of Earth’s upper atmosphere and distant stars from another world.',
+    reinforcement:
+      'Dr. George Carruthers pioneered ultraviolet space optics and instrumentation—his Apollo 16 lunar camera and later shuttle instruments revealed hydrogen in interstellar space.',
+    image: georgeCarruthersImg,
+    imageAlt:
+      'Archival photo of astrophysicist Dr. George Carruthers with the Apollo 16 Far Ultraviolet Camera',
+    credit: 'U.S. Naval Research Laboratory',
+    license: 'Public Domain',
+  },
+  {
+    id: 'emmett-chappelle',
+    name: 'Emmett Chappelle',
+    era: '1960s–2000s',
+    technology: 'Bioluminescence & Remote Sensing',
+    question:
+      'Which NASA Goddard scientist discovered how to use bioluminescent ATP assays to detect microbial life and pioneered laser-induced fluorescence for satellite crop monitoring?',
+    hint: 'He earned 14 U.S. patents spanning astrobiology, medical diagnostics, and remote sensing before induction into the National Inventors Hall of Fame.',
+    reinforcement:
+      'Emmett Chappelle developed bioluminescence-based bacterial detection methods and laser-fluorescence remote sensing used in both biomedical testing and Earth observation.',
+    image: emmettChappelleImg,
+    imageAlt: 'Portrait of NASA scientist Dr. Emmett Chappelle',
+    credit: 'NASA',
+    license: 'Public Domain',
+  },
+  {
+    id: 'granville-woods',
+    name: 'Granville T. Woods',
+    era: '1880s–1900s',
+    technology: 'Railway Telegraph & Electrical Tech',
+    question:
+      'Which self-taught electrical engineer earned over 50 patents—including the Synchronous Multiplex Railway Telegraph that let moving trains communicate with stations?',
+    hint: 'Nicknamed the “Black Edison,” he also improved third-rail electric transit systems, air brakes, and telephone transmitters.',
+    reinforcement:
+      'Granville T. Woods invented induction telegraphy and electric-rail control systems that prevented rail collisions and helped lay the groundwork for modern automated transit.',
+    image: granvilleWoodsImg,
+    imageAlt:
+      '1887 archival portrait of electrical engineer Granville T. Woods',
+    credit: 'William J. Simmons (1887)',
+    license: 'Public Domain',
+  },
+  {
+    id: 'lewis-latimer',
+    name: 'Lewis Howard Latimer',
+    era: '1870s–1910s',
+    technology: 'Carbon-Filament Lamps & Patent Drafting',
+    question:
+      'Which electrical engineer and draftsman patented an improved carbon-filament manufacturing process for incandescent bulbs and drafted Alexander Graham Bell’s telephone patent drawings?',
+    hint: 'He supervised electric street-lighting installations in New York, Philadelphia, Montreal, and London, and joined Thomas Edison’s engineering team.',
+    reinforcement:
+      'Lewis Howard Latimer made electric lighting practical and durable with longer-lasting carbon filaments, authored an early handbook on incandescent lighting, and was a charter member of the Edison Pioneers.',
+    image: lewisLatimerImg,
+    imageAlt: 'Archival portrait of engineer and inventor Lewis Howard Latimer',
+    credit: 'Archival Portrait',
+    license: 'Public Domain',
+  },
+  {
+    id: 'thomas-mensah',
+    name: 'Thomas Mensah',
+    era: '1980s–Present',
+    technology: 'High-Speed Fiber Optics',
+    question:
+      'Which chemical engineer helped accelerate optical-fiber manufacturing speeds at Corning and Bell Labs, making high-bandwidth fiber-optic internet networks commercially viable?',
+    hint: 'Born in Ghana, he earned seven U.S. fiber-optics patents in six years and became a Fellow of the National Academy of Inventors.',
+    reinforcement:
+      'Dr. Thomas Mensah revolutionized fiber-optic drawing and coating processes, slashing production costs so fiber-optic cables could become the global backbone of modern telecommunications.',
+    image: thomasMensahImg,
+    imageAlt: 'Portrait of fiber-optics pioneer Dr. Thomas Mensah',
+    credit: 'Owula kpakpo',
+    license: 'CC BY-SA 4.0',
+  },
+  {
+    id: 'juan-gilbert',
+    name: 'Juan Gilbert',
+    era: '2000s–Present',
+    technology: 'Accessible Electronic Voting',
+    question:
+      'Which computer scientist created Prime III—an open-source, multimodal electronic voting system designed so people with and without disabilities can vote independently?',
+    hint: 'He chairs the Computer & Information Science & Engineering department at the University of Florida and received the Presidential Award for Excellence in STEM Mentoring.',
+    reinforcement:
+      'Dr. Juan Gilbert leads human-centered computing research spanning accessible voting technology, election security, and broadening participation in computing nationwide.',
+    image: juanGilbertImg,
+    imageAlt:
+      'Portrait of computer scientist Dr. Juan Gilbert speaking at the FCC',
+    credit: 'Federal Communications Commission',
+    license: 'Public Domain',
+  },
+  {
+    id: 'charles-isbell',
+    name: 'Charles Isbell',
+    era: '2000s–Present',
+    technology: 'Interactive Machine Learning',
+    question:
+      'Which machine-learning researcher pioneered interactive AI systems that learn from human feedback and helped shape Georgia Tech’s Online Master of Science in Computer Science (OMSCS)?',
+    hint: 'He served as Dean of the College of Computing at Georgia Tech, Provost at UW–Madison, and Chancellor of the University of Illinois Urbana-Champaign.',
+    reinforcement:
+      'Dr. Charles Isbell’s research in reinforcement learning and human-in-the-loop AI—paired with his leadership in scalable online CS education—expanded access to graduate computing degrees worldwide.',
+    image: charlesIsbellImg,
+    imageAlt: 'Portrait of machine-learning researcher Dr. Charles Isbell',
+    credit: 'University of Illinois',
+    license: 'CC BY-SA 4.0',
+  },
+  {
+    id: 'guion-bluford',
+    name: 'Guion Bluford',
+    era: '1970s–1990s',
+    technology: 'Shuttle Avionics & Spaceflight',
+    question:
+      'Which aerospace engineer helped verify Space Shuttle flight software in NASA’s Shuttle Avionics Integration Laboratory before becoming the first African American to fly in space?',
+    hint: 'He earned a Ph.D. in aerospace engineering with a focus on computational fluid dynamics and flew four Space Shuttle missions starting with STS-8 in 1983.',
+    reinforcement:
+      'Dr. Guion “Guy” Bluford combined computational aerodynamics research and avionics systems testing with four Shuttle flights totaling over 688 hours in orbit.',
+    image: guionBlufordImg,
+    imageAlt:
+      'Official NASA portrait of aerospace engineer and astronaut Guion Bluford',
+    credit: 'NASA',
+    license: 'Public Domain',
+  },
+  {
+    id: 'ronald-mcnair',
+    name: 'Ronald McNair',
+    era: '1970s–1980s',
+    technology: 'Laser Physics & Space Systems',
+    question:
+      'Which MIT-trained laser physicist advanced chemical and high-pressure gas laser research at Hughes Research Laboratories before flying aboard the Space Shuttle as a Mission Specialist?',
+    hint: 'He operated the Shuttle’s robotic arm on STS-41-B in 1984 and is honored by the nationwide McNair Scholars Program supporting STEM doctoral students.',
+    reinforcement:
+      'Dr. Ronald McNair’s breakthroughs in optical and laser physics—and his service as a NASA Mission Specialist—inspired generations of scientists through the McNair Scholars Program.',
+    image: ronaldMcnairImg,
+    imageAlt:
+      'Official NASA portrait of laser physicist and astronaut Dr. Ronald McNair',
+    credit: 'NASA',
+    license: 'Public Domain',
+  },
+  {
+    id: 'isaac-gillam',
+    name: 'Isaac Gillam',
+    era: '1960s–1980s',
+    technology: 'Space Shuttle Flight Testing',
+    question:
+      'Which aerospace engineer managed Delta rocket launches and led NASA’s Dryden Flight Research Center during the pivotal Space Shuttle Approach and Landing Tests?',
+    hint: 'He became the first Black director of a NASA field center in 1978 and later served as NASA’s Assistant Associate Administrator for Space Flight.',
+    reinforcement:
+      'Isaac T. Gillam IV guided critical flight-test engineering for the Space Shuttle Enterprise and high-speed experimental aircraft at NASA Dryden (now Armstrong Flight Research Center).',
+    image: isaacGillamImg,
+    imageAlt: 'Archival NASA portrait of aerospace engineer Isaac T. Gillam',
+    credit: 'NASA',
+    license: 'Public Domain',
   },
 ]
