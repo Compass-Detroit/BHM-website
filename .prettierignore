@@ -7,3 +7,6 @@ studio/dist
 studio/.sanity
 *.tsbuildinfo
 .superpowers
+playwright-report
+test-results
+blob-report
