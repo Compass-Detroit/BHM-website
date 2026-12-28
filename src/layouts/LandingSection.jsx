@@ -58,10 +58,9 @@ function LandingSection() {
 
             <p className="text-base leading-relaxed text-bhm-gold-50">
               Compass x NSBE Detroit in partnership with SHPE Detroit, GDG
-              Detroit, Women Techmakers, DevOps Detroit, Detroit Hacker House,
-              Automation Workz, CCS, and IBM are hosting a day of learning,
-              building, connecting, and celebrating Detroit&apos;s tech
-              ecosystem.
+              Detroit, Women Techmakers, DevOps Detroit, Automation Workz, CCS,
+              and IBM are hosting a day of learning, building, connecting, and
+              celebrating Detroit&apos;s tech ecosystem.
             </p>
             <p className="text-base leading-relaxed text-bhm-gold-50">
               Whether you&apos;re a seasoned professional, an ambitious
