@@ -39,4 +39,10 @@ module.exports = {
   globals: {
     __dirname: true,
   },
+  overrides: [
+    {
+      files: ['playwright.config.js', 'e2e/**/*.js'],
+      env: { node: true, browser: true, es2022: true },
+    },
+  ],
 }

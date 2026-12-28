@@ -86,7 +86,7 @@ const Yoda404 = () => {
             setRandomQuote(newQuote)
           }}
           className="rounded-lg bg-primary-500 px-8 py-3 font-semibold text-black shadow-lg transition-colors duration-200 hover:bg-primary-600 hover:shadow-xl"
-          aria-label="Get another Yoda quote"
+          aria-label="Another quote from Yoda"
         >
           Another Quote
         </button>

@@ -115,6 +115,9 @@ Currently, no environment variables are required to run the application. The app
 | `pnpm run lint:fix`     | Automatically fix linting errors                              |
 | `pnpm run format`       | Format code with Prettier                                     |
 | `pnpm run format:check` | Check code formatting with Prettier                           |
+| `pnpm run test:e2e`     | Build the app and run Playwright E2E and accessibility tests  |
+| `pnpm run test:e2e:ui`  | Build the app and open Playwright interactive UI mode         |
+| `pnpm run test:a11y`    | Build the app and run Playwright axe-core accessibility suite |
 | `pnpm run commitlint`   | Validate commit message format                                |
 
 ## Project Structure
