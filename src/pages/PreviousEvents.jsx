@@ -19,7 +19,7 @@ const PreviousEvents = () => {
         <div className="flex flex-col items-center justify-center px-8 py-12 sm:px-10 sm:py-16 md:px-14 md:py-20 lg:px-16 lg:py-24">
           <h1
             id="main-heading"
-            className="mb-8 text-center font-biorhyme text-4xl font-bold text-primary-800 md:text-5xl lg:text-6xl"
+            className="mb-8 text-center font-oxanium text-4xl font-bold text-primary-800 md:text-5xl lg:text-6xl"
           >
             Compass Detroit Past Events
           </h1>
@@ -34,7 +34,7 @@ const PreviousEvents = () => {
             learning.
           </p>
 
-          <h2 className="mt-8 text-center font-biorhyme text-4xl font-bold text-bhm-neutral-700">
+          <h2 className="mt-8 text-center font-oxanium text-4xl font-bold text-bhm-neutral-700">
             Black History Month: Innovation Summit
           </h2>
           <p className="prose mx-auto mt-4 max-w-prose  text-lg leading-relaxed text-bhm-neutral-700">
@@ -59,7 +59,7 @@ const PreviousEvents = () => {
             tech ecosystem.
           </p>
 
-          <h2 className="mt-8 text-center font-biorhyme text-4xl font-bold text-bhm-neutral-700">
+          <h2 className="mt-8 text-center font-oxanium text-4xl font-bold text-bhm-neutral-700">
             Women Techmakers: International Women&apos;s Day
           </h2>
           <p className="prose mx-auto mt-4 max-w-prose text-lg leading-relaxed text-bhm-neutral-700">
@@ -85,7 +85,7 @@ const PreviousEvents = () => {
             shaping Michigan&apos;s tech landscape.
           </p>
 
-          <h2 className="mt-8 text-center font-biorhyme text-4xl font-bold text-bhm-neutral-700">
+          <h2 className="mt-8 text-center font-oxanium text-4xl font-bold text-bhm-neutral-700">
             Michigan DevFest
           </h2>
           <p className="prose mx-auto mt-4 max-w-prose  text-lg leading-relaxed text-bhm-neutral-700">

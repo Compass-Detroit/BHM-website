@@ -296,9 +296,9 @@
   }
 
   :root {
-    font-family: Montserrat, 'Open Sans', Helvetica, Arial, sans-serif;
+    font-family: 'Atkinson Hyperlegible', Helvetica, Arial, sans-serif;
     line-height: 1.5;
-    font-weight: 500;
+    font-weight: 400;
     font-synthesis: none;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
@@ -332,20 +332,45 @@
   font-display: swap;
 }
 
-/* Montserrat Variable Font */
+/* Oxanium Variable Font (Headings) */
 @font-face {
-  font-family: 'Montserrat';
-  src: url('./assets/fonts/Montserrat-VariableFont_wght.woff2') format('woff2');
-  font-weight: 100 900;
+  font-family: 'Oxanium';
+  src: url('./assets/fonts/Oxanium-VariableFont_wght.woff2') format('woff2');
+  font-weight: 200 800;
   font-style: normal;
   font-display: swap;
 }
 
-/* BioRhyme Font */
+/* Atkinson Hyperlegible Font (Body Copy) */
 @font-face {
-  font-family: 'BioRhyme';
-  src: url('./assets/fonts/BioRhyme-ExtraBold.woff2') format('woff2');
-  font-weight: 800;
+  font-family: 'Atkinson Hyperlegible';
+  src: url('./assets/fonts/AtkinsonHyperlegible-Regular.woff2') format('woff2');
+  font-weight: 400;
   font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  src: url('./assets/fonts/AtkinsonHyperlegible-Italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  src: url('./assets/fonts/AtkinsonHyperlegible-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  src: url('./assets/fonts/AtkinsonHyperlegible-BoldItalic.woff2')
+    format('woff2');
+  font-weight: 700;
+  font-style: italic;
   font-display: swap;
 }

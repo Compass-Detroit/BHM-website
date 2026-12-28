@@ -49,18 +49,18 @@ function LandingSection() {
 
         <div className="relative z-10 flex w-full flex-col justify-between bg-bhm-black-950/75 backdrop-blur-[2px] lg:w-1/2">
           <div className="flex grow flex-col items-center justify-center space-y-6 px-6 py-12 opacity-100 sm:px-12 lg:mt-6 lg:p-14">
-            <h2 className="font-biorhyme text-4xl text-bhm-gold-200 sm:text-5xl">
+            <h2 className="font-oxanium text-4xl font-bold text-bhm-gold-200 sm:text-5xl">
               <time dateTime={EVENT.isoDate}>{EVENT.date}</time>
             </h2>
 
-            <p className="prose-2xl text-bhm-gold-50">
+            <p className="text-base leading-relaxed text-bhm-gold-50">
               Compass x NSBE Detroit in partnership with SHPE Detroit, GDG
               Detroit, Women Techmakers, DevOps Detroit, Detroit Hacker House,
               Automation Workz, CCS, and IBM are hosting a day of learning,
               building, connecting, and celebrating Detroit&apos;s tech
               ecosystem.
             </p>
-            <p className="prose-2xl text-bhm-gold-50">
+            <p className="text-base leading-relaxed text-bhm-gold-50">
               Whether you&apos;re a seasoned professional, an ambitious
               innovator, a learner, a leader, or a creative, this is your chance
               to immerse yourself in Detroit&apos;s renaissance and invest in

@@ -105,6 +105,9 @@ export default {
         },
       },
       fontFamily: {
+        sans: ['"Atkinson Hyperlegible"', 'Helvetica', 'Arial', 'sans-serif'],
+        oxanium: ['Oxanium', 'sans-serif'],
+        atkinson: ['"Atkinson Hyperlegible"', 'sans-serif'],
         russell: ['Russell', 'cursive'],
         orbitron: ['Orbitron', 'monospace'],
         asimovian: [
@@ -114,8 +117,6 @@ export default {
           'Times New Roman',
           'serif',
         ],
-        montserrat: ['Montserrat', 'sans-serif'],
-        biorhyme: ['BioRhyme', 'serif'],
       },
       typography: {
         DEFAULT: {
