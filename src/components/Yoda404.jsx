@@ -30,7 +30,7 @@ const Yoda404 = () => {
         <h1 className="font-oxanium text-8xl font-bold text-emerald-800">
           404
         </h1>
-        <h2 className="mt-2 text-5xl text-bhm-neutral-900 md:text-5xl lg:text-6xl">
+        <h2 className="mt-2 font-oxanium text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
           Page Not Found
         </h2>
       </div>

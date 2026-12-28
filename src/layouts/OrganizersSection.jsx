@@ -8,7 +8,7 @@ function OrganizersSection() {
       className="flex flex-col justify-center bg-sky-100 p-8 sm:px-10 md:px-14 lg:px-16"
     >
       <div className="relative flex w-full justify-between pt-0">
-        <h2 className="w-full text-center font-oxanium text-5xl font-bold text-bhm-neutral-900 md:text-5xl lg:text-6xl">
+        <h2 className="w-full text-center font-oxanium text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
           Organizers
         </h2>
       </div>

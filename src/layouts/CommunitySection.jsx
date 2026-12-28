@@ -8,7 +8,7 @@ const CommunitySection = ({ year = new Date().getFullYear() }) => {
     >
       <div className="mx-auto w-full max-w-7xl">
         <div className="relative w-full pt-0">
-          <h2 className="mb-4 w-full text-center font-oxanium text-5xl font-bold text-bhm-neutral-900 md:text-5xl lg:text-6xl">
+          <h2 className="mb-4 w-full text-center font-oxanium text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
             {year ? `${year} ` : ''}Community
           </h2>
         </div>

@@ -351,7 +351,7 @@ const SessionsSection = ({
         <p className="px-12 text-center text-base font-semibold uppercase tracking-wide text-bhm-neutral-700 sm:text-xl">
           From our {year} Summit
         </p>
-        <h2 className="my-8 text-center font-oxanium text-5xl font-bold text-bhm-neutral-900 md:text-5xl lg:text-6xl">
+        <h2 className="my-8 text-center font-oxanium text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
           {year} Schedule
         </h2>
       </div>
