@@ -1,7 +1,7 @@
 import { lazy, Suspense, useCallback, useRef, useState } from 'react'
 import CTAButton from '@/components/ui/CTAButton'
 import HeroTechHistoryBg from '@/assets/images/hero-tech-history.webp'
-import bhmLogo from '@/assets/images/bhmLogo.svg'
+import bhmLogo from '@/assets/images/bhm-logo-2027.webp'
 import { FaGamepad, FaMicrophone, FaTicket } from 'react-icons/fa6'
 import { EVENT } from '@/data/event'
 
@@ -41,9 +41,9 @@ function LandingSection() {
         <div className="relative z-10 my-12 flex w-full items-center justify-center px-4 xs:mt-28 sm:p-12 lg:my-0 lg:w-1/2 lg:border-r-4 lg:border-dotted lg:border-bhm-gold-200/50">
           <img
             src={bhmLogo}
-            alt={`Black History Month ${EVENT.year} logo`}
-            width={1189}
-            height={259}
+            alt={`5th Annual Detroit Black History Month ${EVENT.year} Innovation Summit logo`}
+            width={1135}
+            height={239}
             className="h-auto w-full max-w-full"
             loading="eager"
             fetchPriority="high"
