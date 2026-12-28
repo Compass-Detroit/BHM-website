@@ -137,4 +137,39 @@ test.describe('Interactive UI flows', () => {
     await expect(skipLink).toBeFocused()
     await expect(skipLink).toHaveAttribute('href', '#main-content')
   })
+
+  test('positions every section skip link within its own section so focusing it stays on that section', async ({
+    page,
+    isMobile,
+  }) => {
+    test.skip(isMobile, 'Keyboard Tab skip-link check runs on desktop')
+
+    await page.goto('/')
+
+    const mispositioned = await page.evaluate(() => {
+      const results = []
+      const skipLinks = document.querySelectorAll(
+        'main .skip-link, footer .skip-link'
+      )
+      for (const link of skipLinks) {
+        const section = link.closest('section, footer')
+        const offsetParent = link.offsetParent
+        const insideSection = Boolean(
+          section &&
+          offsetParent &&
+          (offsetParent === section || section.contains(offsetParent))
+        )
+        if (!insideSection) {
+          results.push({
+            text: link.textContent.trim(),
+            sectionId: section?.id || null,
+            offsetParentTag: offsetParent?.tagName || null,
+          })
+        }
+      }
+      return results
+    })
+
+    expect(mispositioned).toEqual([])
+  })
 })
