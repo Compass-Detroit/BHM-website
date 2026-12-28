@@ -214,7 +214,7 @@ function HeroQuizModal({ onClose, initialSeenIds = [], onSeenIdsChange }) {
           <h3
             ref={questionHeadingRef}
             tabIndex={-1}
-            className="mb-5 font-oxanium text-xl font-bold leading-snug text-bhm-gold-50 focus:outline-none sm:text-2xl"
+            className="mb-5 font-oxanium text-[1.2rem] font-bold leading-snug text-bhm-gold-50 focus:outline-none"
           >
             {currentQuestion.question}
           </h3>
