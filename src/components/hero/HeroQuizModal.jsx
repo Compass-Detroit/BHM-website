@@ -43,7 +43,7 @@ function MysterySilhouette() {
         </svg>
         <span
           aria-hidden="true"
-          className="absolute flex size-14 items-center justify-center rounded-full border-2 border-primary-400 bg-bhm-black-950 font-oxanium text-3xl font-extrabold text-primary-400 shadow-lg"
+          className="absolute flex size-14 items-center justify-center rounded-full border-2 border-primary-400 bg-bhm-black-950 font-montserrat text-3xl font-extrabold text-primary-400 shadow-lg"
         >
           ?
         </span>
@@ -214,7 +214,7 @@ function HeroQuizModal({ onClose, initialSeenIds = [], onSeenIdsChange }) {
           <h3
             ref={questionHeadingRef}
             tabIndex={-1}
-            className="mb-5 font-oxanium text-[1.2rem] font-bold leading-snug text-bhm-gold-50 focus:outline-none"
+            className="mb-5 font-montserrat text-[1.2rem] font-bold leading-snug text-bhm-gold-50 focus:outline-none"
           >
             {currentQuestion.question}
           </h3>
@@ -328,7 +328,7 @@ function HeroQuizModal({ onClose, initialSeenIds = [], onSeenIdsChange }) {
                     : 'border-bhm-gold-400 bg-bhm-black-800 text-bhm-gold-50'
                 }`}
               >
-                <p className="font-oxanium text-lg font-bold text-primary-300">
+                <p className="font-montserrat text-lg font-bold text-primary-300">
                   {state.phase === 'revealed_correct'
                     ? `Spot on! ${currentQuestion.name}`
                     : `It's ${currentQuestion.name}`}
@@ -374,7 +374,7 @@ function HeroQuizModal({ onClose, initialSeenIds = [], onSeenIdsChange }) {
         <h3
           ref={completeHeadingRef}
           tabIndex={-1}
-          className="font-oxanium text-3xl font-bold text-primary-300 focus:outline-none sm:text-4xl"
+          className="font-montserrat text-3xl font-bold text-primary-300 focus:outline-none sm:text-4xl"
         >
           {headline}
         </h3>
@@ -458,7 +458,7 @@ function HeroQuizModal({ onClose, initialSeenIds = [], onSeenIdsChange }) {
           <div className="flex flex-wrap items-center gap-3">
             <h2
               id="pioneers-quiz-title"
-              className="font-oxanium text-lg font-bold text-primary-400 sm:text-xl"
+              className="font-montserrat text-lg font-bold text-primary-400 sm:text-xl"
             >
               Pioneers of Tech
             </h2>

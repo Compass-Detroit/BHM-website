@@ -14,7 +14,7 @@ const SponsorsSection = ({
       className="flex flex-col justify-center bg-white p-8 sm:px-10 md:px-14 lg:px-16"
     >
       <div className="flex w-full justify-between pt-0">
-        <h2 className="w-full text-center font-oxanium text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
+        <h2 className="w-full text-center font-montserrat text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
           {year && !isCurrentYear ? `${year} ` : ''}Sponsors
         </h2>
         <img

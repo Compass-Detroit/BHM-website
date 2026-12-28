@@ -2,7 +2,7 @@ const HackathonInfo = () => {
   return (
     <div className="mx-auto max-w-6xl space-y-12 py-8">
       <div className="text-center">
-        <h2 className="mb-4 font-oxanium text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
+        <h2 className="mb-4 font-montserrat text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
           IBM AI Hackathon
         </h2>
         <p className="prose mx-auto max-w-3xl text-pretty text-left text-xl leading-relaxed text-gray-700">

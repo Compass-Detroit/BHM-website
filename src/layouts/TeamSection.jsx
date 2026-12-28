@@ -76,7 +76,7 @@ const TeamSection = ({ teamData, year }) => {
     >
       <SectionSkipLink href="#page-footer">Skip to footer</SectionSkipLink>
       <div className="flex w-full justify-center pt-0">
-        <h2 className="mb-4 w-full text-center font-oxanium text-4xl font-bold text-bhm-neutral-900 md:mb-6 lg:text-[2.75rem] lg:leading-tight">
+        <h2 className="mb-4 w-full text-center font-montserrat text-4xl font-bold text-bhm-neutral-900 md:mb-6 lg:text-[2.75rem] lg:leading-tight">
           {year ? `${year} ` : ''}Leadership Team
         </h2>
       </div>

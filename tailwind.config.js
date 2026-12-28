@@ -106,7 +106,7 @@ export default {
       },
       fontFamily: {
         sans: ['"Atkinson Hyperlegible"', 'Helvetica', 'Arial', 'sans-serif'],
-        oxanium: ['Oxanium', 'sans-serif'],
+        montserrat: ['Montserrat', 'sans-serif'],
         atkinson: ['"Atkinson Hyperlegible"', 'sans-serif'],
         russell: ['Russell', 'cursive'],
         orbitron: ['Orbitron', 'monospace'],

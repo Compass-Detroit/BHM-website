@@ -8,7 +8,7 @@ const MembersSection = () => {
       className="bg-bhm-gold-100 p-8 pb-24 pt-16 sm:px-10 md:px-14 lg:px-16"
     >
       <div className="flex w-full justify-center pt-0">
-        <h2 className="my-4 w-full text-center font-oxanium text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
+        <h2 className="my-4 w-full text-center font-montserrat text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
           Membership
         </h2>
       </div>
@@ -23,7 +23,7 @@ const MembersSection = () => {
         <div className="mt-6 grid w-full grid-cols-1 gap-8 md:grid-cols-3">
           {/* Left column — 2/3 width on desktop: Why Join + bullet points */}
           <div className="min-w-0 md:col-span-2">
-            <h3 className="mb-4 font-oxanium text-4xl font-bold text-gray-900">
+            <h3 className="mb-4 font-montserrat text-4xl font-bold text-gray-900">
               Why join?
             </h3>
 

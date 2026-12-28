@@ -43,7 +43,7 @@ const SpeakersContent = ({ year, defaultExpanded }) => {
       <p className="px-12 text-center text-base font-semibold uppercase tracking-wide text-bhm-neutral-700 sm:text-xl">
         From our {year} Summit
       </p>
-      <h2 className="w-full text-center font-oxanium text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
+      <h2 className="w-full text-center font-montserrat text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
         {year} Speakers
       </h2>
     </div>

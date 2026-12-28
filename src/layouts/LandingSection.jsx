@@ -52,7 +52,7 @@ function LandingSection() {
 
         <div className="relative z-10 flex w-full flex-col justify-between bg-bhm-black-950/75 backdrop-blur-[2px] lg:w-1/2">
           <div className="flex grow flex-col items-center justify-center space-y-6 px-6 py-12 opacity-100 sm:px-12 lg:mt-6 lg:p-14">
-            <h2 className="font-oxanium text-4xl font-bold text-bhm-gold-200 sm:text-5xl">
+            <h2 className="font-montserrat text-4xl font-bold text-bhm-gold-200 sm:text-5xl">
               <time dateTime={EVENT.isoDate}>{EVENT.date}</time>
             </h2>
 

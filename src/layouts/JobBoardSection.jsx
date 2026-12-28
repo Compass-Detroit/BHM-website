@@ -10,7 +10,7 @@ const JobBoardSection = ({ year = new Date().getFullYear() }) => {
     >
       <SectionSkipLink href="#partners">Skip job board</SectionSkipLink>
       <div className="relative w-full pt-0">
-        <h2 className="relative z-10 w-full text-center font-oxanium text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
+        <h2 className="relative z-10 w-full text-center font-montserrat text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
           {year ? `${year} ` : ''}Job Board
         </h2>
       </div>

@@ -39,7 +39,7 @@ function AttendeeSection() {
       <SectionSkipLink href="#location">Skip attendees section</SectionSkipLink>
 
       {/* Section Title */}
-      <h2 className="mb-8 w-full text-center font-oxanium text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
+      <h2 className="mb-8 w-full text-center font-montserrat text-4xl font-bold text-bhm-neutral-900 lg:text-[2.75rem] lg:leading-tight">
         Attendees
       </h2>
 
