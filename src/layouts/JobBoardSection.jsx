@@ -39,7 +39,7 @@ const JobBoardSection = ({ year = new Date().getFullYear() }) => {
               className="group block h-full"
               aria-label={
                 company.name === 'Resume Drop'
-                  ? `Submit your resume at ${company.website} (opens in a new tab)`
+                  ? `Resume Drop — submit your resume at ${company.website} (opens in a new tab)`
                   : `Visit ${company.name}'s careers page at ${company.website} (opens in a new tab)`
               }
             >

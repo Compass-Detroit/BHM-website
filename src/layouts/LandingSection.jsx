@@ -42,8 +42,11 @@ function LandingSection() {
           <img
             src={bhmLogo}
             alt={`Black History Month ${EVENT.year} logo`}
+            width={1189}
+            height={259}
             className="h-auto w-full max-w-full"
             loading="eager"
+            fetchPriority="high"
           />
         </div>
 
