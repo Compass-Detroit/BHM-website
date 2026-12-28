@@ -5,6 +5,7 @@ import charlesIsbellImg from '@/assets/images/pioneers/charles-isbell.webp'
 import christineDardenImg from '@/assets/images/pioneers/christine-darden.webp'
 import davidBlackwellImg from '@/assets/images/pioneers/david-blackwell.webp'
 import dorothyVaughanImg from '@/assets/images/pioneers/dorothy-vaughan.webp'
+import elijahMccoyImg from '@/assets/images/pioneers/elijah-mccoy.webp'
 import emmettChappelleImg from '@/assets/images/pioneers/emmett-chappelle.webp'
 import georgeCarruthersImg from '@/assets/images/pioneers/george-carruthers.webp'
 import gladysWestImg from '@/assets/images/pioneers/gladys-west.webp'
@@ -12,7 +13,6 @@ import granvilleWoodsImg from '@/assets/images/pioneers/granville-woods.webp'
 import guionBlufordImg from '@/assets/images/pioneers/guion-bluford.webp'
 import isaacGillamImg from '@/assets/images/pioneers/isaac-gillam.webp'
 import jamesWestImg from '@/assets/images/pioneers/james-west.webp'
-import jerryLawsonImg from '@/assets/images/pioneers/jerry-lawson.webp'
 import joyBuolamwiniImg from '@/assets/images/pioneers/joy-buolamwini.webp'
 import juanGilbertImg from '@/assets/images/pioneers/juan-gilbert.webp'
 import katherineJohnsonImg from '@/assets/images/pioneers/katherine-johnson.webp'
@@ -258,20 +258,20 @@ export const PIONEERS_QUIZ = [
     license: 'CC BY 4.0',
   },
   {
-    id: 'jerry-lawson',
-    name: 'Jerry Lawson',
-    era: '1970s',
-    technology: 'Video Game Cartridges',
+    id: 'elijah-mccoy',
+    name: 'Elijah McCoy',
+    era: '1870s–1920s',
+    technology: 'Automatic Engine Lubrication',
     question:
-      'Which Fairchild Semiconductor engineer led the design of the Channel F console and pioneered interchangeable ROM video game cartridges?',
-    hint: 'He was one of the few Black engineers in Silicon Valley’s Homebrew Computer Club and later founded VideoSoft, an early Black-owned game studio.',
+      'Which Michigan mechanical engineer invented an automatic oil-drip lubricator for steam locomotives and industrial machinery—earning 57 U.S. patents during a career rooted in Ypsilanti and Detroit?',
+    hint: 'Trained in mechanical engineering in Scotland before settling in Ypsilanti and Detroit, his reliable lubricator is widely linked to the phrase “the real McCoy.”',
     reinforcement:
-      'Jerry Lawson engineered the Fairchild Channel F’s swappable ROM cartridge system in 1976, transforming home gaming from single-game boxes into programmable platforms.',
-    image: jerryLawsonImg,
+      'Elijah McCoy transformed rail and factory engineering by allowing engines to stay lubricated while running nonstop, eliminating frequent shutdowns and shaping modern industrial automation.',
+    image: elijahMccoyImg,
     imageAlt:
-      'Portrait of video game engineering pioneer Jerry Lawson at a console',
-    credit: 'Drew Verbis / OU133',
-    license: 'CC BY-SA 4.0',
+      'Archival c. 1895 portrait of mechanical engineer and inventor Elijah McCoy',
+    credit: 'The Henry Ford / Detroit Public Library',
+    license: 'Public Domain',
   },
   {
     id: 'james-west',
@@ -360,7 +360,7 @@ export const PIONEERS_QUIZ = [
     reinforcement:
       'Emmett Chappelle developed bioluminescence-based bacterial detection methods and laser-fluorescence remote sensing used in both biomedical testing and Earth observation.',
     image: emmettChappelleImg,
-    imageAlt: 'Portrait of NASA scientist Dr. Emmett Chappelle',
+    imageAlt: 'Portrait of NASA scientist Emmett Chappelle',
     credit: 'NASA',
     license: 'Public Domain',
   },
@@ -398,10 +398,10 @@ export const PIONEERS_QUIZ = [
   {
     id: 'thomas-mensah',
     name: 'Thomas Mensah',
-    era: '1980s–Present',
+    era: '1980s–2020s',
     technology: 'High-Speed Fiber Optics',
     question:
-      'Which chemical engineer helped accelerate optical-fiber manufacturing speeds at Corning and Bell Labs, making high-bandwidth fiber-optic internet networks commercially viable?',
+      'Which chemical engineer helped accelerate optical-fiber manufacturing speeds at Corning before advancing fiber-optic systems at Bell Labs, making high-bandwidth internet networks commercially viable?',
     hint: 'Born in Ghana, he earned seven U.S. fiber-optics patents in six years and became a Fellow of the National Academy of Inventors.',
     reinforcement:
       'Dr. Thomas Mensah revolutionized fiber-optic drawing and coating processes, slashing production costs so fiber-optic cables could become the global backbone of modern telecommunications.',
@@ -417,7 +417,7 @@ export const PIONEERS_QUIZ = [
     technology: 'Accessible Electronic Voting',
     question:
       'Which computer scientist created Prime III—an open-source, multimodal electronic voting system designed so people with and without disabilities can vote independently?',
-    hint: 'He chairs the Computer & Information Science & Engineering department at the University of Florida and received the Presidential Award for Excellence in STEM Mentoring.',
+    hint: 'He chaired the Computer & Information Science & Engineering department at the University of Florida and received the Presidential Award for Excellence in STEM Mentoring.',
     reinforcement:
       'Dr. Juan Gilbert leads human-centered computing research spanning accessible voting technology, election security, and broadening participation in computing nationwide.',
     image: juanGilbertImg,

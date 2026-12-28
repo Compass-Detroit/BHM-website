@@ -1,6 +1,6 @@
 import { describe, it } from 'node:test'
 import assert from 'node:assert/strict'
-import { existsSync, readFileSync, statSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import path from 'node:path'
 
 const DATASET_PATH = path.resolve('src/data/pioneersQuiz.js')
@@ -122,5 +122,50 @@ describe('pioneersQuiz dataset integrity', () => {
       }
     }
     assert.deepEqual(leaks, [])
+  })
+
+  it('has no orphaned portrait assets on disk and uses verified portraits only', () => {
+    const importedFiles = new Set(
+      PIONEERS_QUIZ.map((p) => path.basename(p.image))
+    )
+    const diskFiles = readdirSync(
+      path.resolve('src/assets/images/pioneers')
+    ).filter((f) => f.endsWith('.webp'))
+
+    assert.deepEqual([...diskFiles].sort(), [...importedFiles].sort())
+    assert.ok(
+      !PIONEERS_QUIZ.some((p) => p.id === 'jerry-lawson'),
+      'jerry-lawson lacked a verified PD/CC portrait of the engineer and must not be shipped'
+    )
+    assert.ok(
+      PIONEERS_QUIZ.some((p) => p.id === 'elijah-mccoy'),
+      'elijah-mccoy verified PD backup must be present'
+    )
+  })
+
+  it('reflects verified biographical accuracy for Mensah, Gilbert, and Chappelle', () => {
+    const byId = new Map(PIONEERS_QUIZ.map((p) => [p.id, p]))
+
+    const mensah = byId.get('thomas-mensah')
+    assert.ok(mensah, 'thomas-mensah entry missing')
+    assert.equal(mensah.era, '1980s–2020s')
+    assert.ok(
+      !mensah.question.includes('at Corning and Bell Labs'),
+      'Mensah fiber-drawing speed breakthroughs were at Corning before Bell Labs'
+    )
+
+    const gilbert = byId.get('juan-gilbert')
+    assert.ok(gilbert, 'juan-gilbert entry missing')
+    assert.ok(
+      !gilbert.hint.includes('He chairs '),
+      'Juan Gilbert stepped down as CISE chair in 2025'
+    )
+
+    const chappelle = byId.get('emmett-chappelle')
+    assert.ok(chappelle, 'emmett-chappelle entry missing')
+    assert.ok(
+      !chappelle.imageAlt.includes('Dr.'),
+      'Emmett Chappelle did not hold a Ph.D.'
+    )
   })
 })
