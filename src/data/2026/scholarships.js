@@ -30,7 +30,7 @@ const scholarships = [
     id: 2,
     name: 'NSBE Detroit',
     logo: NSBEDetroit,
-    url: 'https://nsbedetroitprofessionals.org/',
+    url: 'https://linktr.ee/nsbe_detroit_professionals',
     winners: [
       {
         id: 2,

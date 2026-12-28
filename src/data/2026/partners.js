@@ -18,10 +18,10 @@ export const partnersData = {
   partners: [
     {
       id: 1,
-      name: 'DTE',
-      logo: DTE,
-      desc: 'DTE Energy (NYSE: DTE) is a Detroit-based diversified energy company involved in the development and management of energy-related businesses and services nationwide. Its operating units include an electric company serving 2.3 million customers in Southeast Michigan and a natural gas company serving 1.3 million customers in Michigan. The DTE portfolio also includes non-utility businesses focused on industrial energy services, renewable natural gas, and energy marketing and trading.',
-      url: 'https://www.dteenergy.com/',
+      name: 'NSBE Detroit',
+      logo: NSBEDetroit,
+      desc: 'Representing Black Engineers in Detroit. NSBE Detroit Professionals strive to increase technical awareness, encourage scholastic achievement, and stimulate enthusiasm in the black engineering community of Detroit. NSBEs mission is to increase the number of culturally responsible Black engineers who excel academically, succeed professionally and positively impact the community. The NSBE Professionals inspire the next generation of technical professionals, and serve as a catalyst for transform.',
+      url: 'https://linktr.ee/nsbe_detroit_professionals',
     },
     {
       id: 2,
@@ -32,10 +32,10 @@ export const partnersData = {
     },
     {
       id: 3,
-      name: 'NSBE Detroit',
-      logo: NSBEDetroit,
-      desc: 'Representing Black Engineers in Detroit. NSBE Detroit Professionals strive to increase technical awareness, encourage scholastic achievement, and stimulate enthusiasm in the black engineering community of Detroit. NSBEs mission is to increase the number of culturally responsible Black engineers who excel academically, succeed professionally and positively impact the community. The NSBE Professionals inspire the next generation of technical professionals, and serve as a catalyst for transform.',
-      url: 'https://nsbedetroitprofessionals.org/',
+      name: 'DTE',
+      logo: DTE,
+      desc: 'DTE Energy (NYSE: DTE) is a Detroit-based diversified energy company involved in the development and management of energy-related businesses and services nationwide. Its operating units include an electric company serving 2.3 million customers in Southeast Michigan and a natural gas company serving 1.3 million customers in Michigan. The DTE portfolio also includes non-utility businesses focused on industrial energy services, renewable natural gas, and energy marketing and trading.',
+      url: 'https://www.dteenergy.com/',
     },
     {
       id: 4,
